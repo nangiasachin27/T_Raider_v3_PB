@@ -360,5 +360,22 @@
             "RSI": 3,
             "ATR_BREAKOUT": 2
         }
+    },
+    {
+        "date": "2026-11-28",
+        "total_universe": 208,
+        "strategies": {
+            "STRETCH": 81,
+            "MACD": 39,
+            "NONE": 31,
+            "OBV_MOMENTUM": 17,
+            "RSI_DIVERGENCE": 16,
+            "NR7_SQUEEZE": 14,
+            "BREAKOUT": 7,
+            "RSI": 4,
+            "VOLATILITY": 4,
+            "ATR_BREAKOUT": 2,
+            "TREND": 1
+        }
     }
 ]
