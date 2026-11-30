@@ -5,19 +5,19 @@
             "qty": 58,
             "entry_price": 404.25,
             "entry_date": "2026-11-12",
-            "peak_price": 410.3
+            "peak_price": 418.0
         },
         "DLF.NS": {
             "qty": 29,
             "entry_price": 766.5,
             "entry_date": "2026-11-12",
-            "peak_price": 796.0
+            "peak_price": 803.9
         },
         "BANKINDIA.NS": {
             "qty": 146,
             "entry_price": 154.10000610351562,
             "entry_date": "2026-11-13",
-            "peak_price": 163.97
+            "peak_price": 164.0
         },
         "FORTIS.NS": {
             "qty": 29,
@@ -35,7 +35,7 @@
             "qty": 7,
             "entry_price": 485.95001220703125,
             "entry_date": "2026-11-25",
-            "peak_price": 487.1
+            "peak_price": 493.6
         }
     },
     "history": [
