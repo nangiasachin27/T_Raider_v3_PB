@@ -1,18 +1,6 @@
 {
-    "cash": 1165.7805004119873,
+    "cash": 2242.479169845581,
     "holdings": {
-        "BEL.NS": {
-            "qty": 58,
-            "entry_price": 404.25,
-            "entry_date": "2026-11-12",
-            "peak_price": 420.55
-        },
-        "DLF.NS": {
-            "qty": 29,
-            "entry_price": 766.5,
-            "entry_date": "2026-11-12",
-            "peak_price": 803.9
-        },
         "BANKINDIA.NS": {
             "qty": 146,
             "entry_price": 154.10000610351562,
@@ -29,13 +17,23 @@
             "qty": 8,
             "entry_price": 2718.5,
             "entry_date": "2026-11-25",
-            "peak_price": 2923.3
+            "peak_price": 2923.6001
         },
         "JSWENERGY.NS": {
             "qty": 7,
             "entry_price": 485.95001220703125,
             "entry_date": "2026-11-25",
             "peak_price": 508.9
+        },
+        "CHOLAFIN.NS": {
+            "qty": 13,
+            "entry_price": 1770.0,
+            "entry_date": "2026-12-02"
+        },
+        "TITAN.NS": {
+            "qty": 5,
+            "entry_price": 4600.7001953125,
+            "entry_date": "2026-12-02"
         }
     },
     "history": [
@@ -2369,6 +2367,42 @@
             "price": 807.5499877929688,
             "strategy": "ConcentrationTrim (20.1% -> 20%)",
             "total": 807.55
+        },
+        {
+            "timestamp": "2026-12-02 09:51:29",
+            "ticker": "BEL.NS",
+            "side": "sell",
+            "qty": 58,
+            "price": 417.0,
+            "strategy": "Signal Exit",
+            "total": 24186.0
+        },
+        {
+            "timestamp": "2026-12-02 09:51:29",
+            "ticker": "DLF.NS",
+            "side": "sell",
+            "qty": 29,
+            "price": 789.7999877929688,
+            "strategy": "Signal Exit",
+            "total": 22904.2
+        },
+        {
+            "timestamp": "2026-12-02 09:51:29",
+            "ticker": "CHOLAFIN.NS",
+            "side": "buy",
+            "qty": 13,
+            "price": 1770.0,
+            "strategy": "ATR Sized (ATR:46.6) [BALANCED]",
+            "total": 23010.0
+        },
+        {
+            "timestamp": "2026-12-02 09:51:29",
+            "ticker": "TITAN.NS",
+            "side": "buy",
+            "qty": 5,
+            "price": 4600.7001953125,
+            "strategy": "ATR Sized (ATR:121.9) [BALANCED]",
+            "total": 23003.5
         }
     ]
 }
