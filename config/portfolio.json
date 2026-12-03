@@ -1,5 +1,5 @@
 {
-    "cash": 2242.479169845581,
+    "cash": 70.4291820526123,
     "holdings": {
         "BANKINDIA.NS": {
             "qty": 146,
@@ -8,16 +8,15 @@
             "peak_price": 166.11
         },
         "FORTIS.NS": {
-            "qty": 29,
+            "qty": 28,
             "entry_price": 801.0,
-            "entry_date": "2026-11-16",
-            "peak_price": 832.0
+            "entry_date": "2026-11-16"
         },
         "GLENMARK.NS": {
             "qty": 8,
             "entry_price": 2718.5,
             "entry_date": "2026-11-25",
-            "peak_price": 2923.6001
+            "peak_price": 2932.0
         },
         "JSWENERGY.NS": {
             "qty": 7,
@@ -28,12 +27,19 @@
         "CHOLAFIN.NS": {
             "qty": 13,
             "entry_price": 1770.0,
-            "entry_date": "2026-12-02"
+            "entry_date": "2026-12-02",
+            "peak_price": 1770.1
         },
         "TITAN.NS": {
             "qty": 5,
             "entry_price": 4600.7001953125,
-            "entry_date": "2026-12-02"
+            "entry_date": "2026-12-02",
+            "peak_price": 4638.5
+        },
+        "GRASIM.NS": {
+            "qty": 1,
+            "entry_price": 3047.0,
+            "entry_date": "2026-12-03"
         }
     },
     "history": [
@@ -2403,6 +2409,24 @@
             "price": 4600.7001953125,
             "strategy": "ATR Sized (ATR:121.9) [BALANCED]",
             "total": 23003.5
+        },
+        {
+            "timestamp": "2026-12-03 09:51:28",
+            "ticker": "FORTIS.NS",
+            "side": "sell",
+            "qty": 1,
+            "price": 874.9500122070312,
+            "strategy": "ConcentrationTrim (20.4% -> 20%)",
+            "total": 874.95
+        },
+        {
+            "timestamp": "2026-12-03 09:51:39",
+            "ticker": "GRASIM.NS",
+            "side": "buy",
+            "qty": 1,
+            "price": 3047.0,
+            "strategy": "ATR Sized (ATR:77.9) [CONSERVATIVE]",
+            "total": 3047.0
         }
     ]
 }
