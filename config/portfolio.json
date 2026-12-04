@@ -5,18 +5,19 @@
             "qty": 146,
             "entry_price": 154.10000610351562,
             "entry_date": "2026-11-13",
-            "peak_price": 166.11
+            "peak_price": 169.02
         },
         "FORTIS.NS": {
             "qty": 28,
             "entry_price": 801.0,
-            "entry_date": "2026-11-16"
+            "entry_date": "2026-11-16",
+            "peak_price": 864.35
         },
         "GLENMARK.NS": {
             "qty": 8,
             "entry_price": 2718.5,
             "entry_date": "2026-11-25",
-            "peak_price": 2932.0
+            "peak_price": 3030.3999
         },
         "JSWENERGY.NS": {
             "qty": 7,

@@ -1,5 +1,5 @@
 {
   "confirmed_mode": "CONSERVATIVE",
-  "pending_mode": null,
-  "pending_count": 0
+  "pending_mode": "BALANCED",
+  "pending_count": 1
 }
