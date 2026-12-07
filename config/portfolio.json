@@ -1,17 +1,16 @@
 {
-    "cash": 70.4291820526123,
+    "cash": 595.6392040252686,
     "holdings": {
         "BANKINDIA.NS": {
-            "qty": 146,
+            "qty": 143,
             "entry_price": 154.10000610351562,
-            "entry_date": "2026-11-13",
-            "peak_price": 169.02
+            "entry_date": "2026-11-13"
         },
         "FORTIS.NS": {
             "qty": 28,
             "entry_price": 801.0,
             "entry_date": "2026-11-16",
-            "peak_price": 864.35
+            "peak_price": 876.95
         },
         "GLENMARK.NS": {
             "qty": 8,
@@ -35,12 +34,13 @@
             "qty": 5,
             "entry_price": 4600.7001953125,
             "entry_date": "2026-12-02",
-            "peak_price": 4638.5
+            "peak_price": 4642.2002
         },
         "GRASIM.NS": {
             "qty": 1,
             "entry_price": 3047.0,
-            "entry_date": "2026-12-03"
+            "entry_date": "2026-12-03",
+            "peak_price": 3081.0
         }
     },
     "history": [
@@ -2428,6 +2428,15 @@
             "price": 3047.0,
             "strategy": "ATR Sized (ATR:77.9) [CONSERVATIVE]",
             "total": 3047.0
+        },
+        {
+            "timestamp": "2026-12-07 09:51:35",
+            "ticker": "BANKINDIA.NS",
+            "side": "sell",
+            "qty": 3,
+            "price": 175.07000732421875,
+            "strategy": "ConcentrationTrim (20.3% -> 20%)",
+            "total": 525.21
         }
     ]
 }
