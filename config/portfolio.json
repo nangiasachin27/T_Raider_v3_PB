@@ -1,16 +1,11 @@
 {
-    "cash": 595.6392040252686,
+    "cash": 637.567792892456,
     "holdings": {
-        "BANKINDIA.NS": {
-            "qty": 143,
-            "entry_price": 154.10000610351562,
-            "entry_date": "2026-11-13"
-        },
         "FORTIS.NS": {
             "qty": 28,
             "entry_price": 801.0,
             "entry_date": "2026-11-16",
-            "peak_price": 876.95
+            "peak_price": 884.3
         },
         "GLENMARK.NS": {
             "qty": 8,
@@ -34,13 +29,23 @@
             "qty": 5,
             "entry_price": 4600.7001953125,
             "entry_date": "2026-12-02",
-            "peak_price": 4642.2002
+            "peak_price": 4814.6001
         },
         "GRASIM.NS": {
             "qty": 1,
             "entry_price": 3047.0,
             "entry_date": "2026-12-03",
-            "peak_price": 3081.0
+            "peak_price": 3106.3999
+        },
+        "ADANIPOWER.NS": {
+            "qty": 107,
+            "entry_price": 185.16000366210938,
+            "entry_date": "2026-12-08"
+        },
+        "GODREJCP.NS": {
+            "qty": 6,
+            "entry_price": 901.1500244140625,
+            "entry_date": "2026-12-08"
         }
     },
     "history": [
@@ -2437,6 +2442,33 @@
             "price": 175.07000732421875,
             "strategy": "ConcentrationTrim (20.3% -> 20%)",
             "total": 525.21
+        },
+        {
+            "timestamp": "2026-12-08 09:51:46",
+            "ticker": "BANKINDIA.NS",
+            "side": "sell",
+            "qty": 143,
+            "price": 176.64999389648438,
+            "strategy": "Signal Exit",
+            "total": 25260.95
+        },
+        {
+            "timestamp": "2026-12-08 09:51:46",
+            "ticker": "ADANIPOWER.NS",
+            "side": "buy",
+            "qty": 107,
+            "price": 185.16000366210938,
+            "strategy": "ATR Sized (ATR:6.6) [BALANCED]",
+            "total": 19812.12
+        },
+        {
+            "timestamp": "2026-12-08 09:51:46",
+            "ticker": "GODREJCP.NS",
+            "side": "buy",
+            "qty": 6,
+            "price": 901.1500244140625,
+            "strategy": "ATR Sized (ATR:27.3) [BALANCED]",
+            "total": 5406.9
         }
     ]
 }
