@@ -1,54 +1,6 @@
 {
-    "cash": 637.567792892456,
-    "holdings": {
-        "FORTIS.NS": {
-            "qty": 28,
-            "entry_price": 801.0,
-            "entry_date": "2026-11-16",
-            "peak_price": 884.3
-        },
-        "GLENMARK.NS": {
-            "qty": 8,
-            "entry_price": 2718.5,
-            "entry_date": "2026-11-25",
-            "peak_price": 3052.8999
-        },
-        "JSWENERGY.NS": {
-            "qty": 7,
-            "entry_price": 485.95001220703125,
-            "entry_date": "2026-11-25",
-            "peak_price": 508.9
-        },
-        "CHOLAFIN.NS": {
-            "qty": 13,
-            "entry_price": 1770.0,
-            "entry_date": "2026-12-02",
-            "peak_price": 1770.1
-        },
-        "TITAN.NS": {
-            "qty": 5,
-            "entry_price": 4600.7001953125,
-            "entry_date": "2026-12-02",
-            "peak_price": 4825.2998
-        },
-        "GRASIM.NS": {
-            "qty": 1,
-            "entry_price": 3047.0,
-            "entry_date": "2026-12-03",
-            "peak_price": 3168.8
-        },
-        "ADANIPOWER.NS": {
-            "qty": 107,
-            "entry_price": 185.16000366210938,
-            "entry_date": "2026-12-08",
-            "peak_price": 189.71
-        },
-        "GODREJCP.NS": {
-            "qty": 6,
-            "entry_price": 901.1500244140625,
-            "entry_date": "2026-12-08"
-        }
-    },
+    "cash": 128529.96870231628,
+    "holdings": {},
     "history": [
         {
             "timestamp": "2026-04-30 22:55:14",
@@ -2470,6 +2422,78 @@
             "price": 901.1500244140625,
             "strategy": "ATR Sized (ATR:27.3) [BALANCED]",
             "total": 5406.9
+        },
+        {
+            "timestamp": "2026-12-11 09:51:22",
+            "ticker": "FORTIS.NS",
+            "side": "sell",
+            "qty": 28,
+            "price": 869.7999877929688,
+            "strategy": "Paper-QuarterlyHarvest",
+            "total": 24354.4
+        },
+        {
+            "timestamp": "2026-12-11 09:51:22",
+            "ticker": "GLENMARK.NS",
+            "side": "sell",
+            "qty": 8,
+            "price": 3032.800048828125,
+            "strategy": "Paper-QuarterlyHarvest",
+            "total": 24262.4
+        },
+        {
+            "timestamp": "2026-12-11 09:51:23",
+            "ticker": "JSWENERGY.NS",
+            "side": "sell",
+            "qty": 7,
+            "price": 491.75,
+            "strategy": "Paper-QuarterlyHarvest",
+            "total": 3442.25
+        },
+        {
+            "timestamp": "2026-12-11 09:51:23",
+            "ticker": "CHOLAFIN.NS",
+            "side": "sell",
+            "qty": 13,
+            "price": 1776.800048828125,
+            "strategy": "Paper-QuarterlyHarvest",
+            "total": 23098.4
+        },
+        {
+            "timestamp": "2026-12-11 09:51:23",
+            "ticker": "TITAN.NS",
+            "side": "sell",
+            "qty": 5,
+            "price": 4802.2001953125,
+            "strategy": "Paper-QuarterlyHarvest",
+            "total": 24011.0
+        },
+        {
+            "timestamp": "2026-12-11 09:51:23",
+            "ticker": "GRASIM.NS",
+            "side": "sell",
+            "qty": 1,
+            "price": 3158.800048828125,
+            "strategy": "Paper-QuarterlyHarvest",
+            "total": 3158.8
+        },
+        {
+            "timestamp": "2026-12-11 09:51:23",
+            "ticker": "ADANIPOWER.NS",
+            "side": "sell",
+            "qty": 107,
+            "price": 188.64999389648438,
+            "strategy": "Paper-QuarterlyHarvest",
+            "total": 20185.55
+        },
+        {
+            "timestamp": "2026-12-11 09:51:23",
+            "ticker": "GODREJCP.NS",
+            "side": "sell",
+            "qty": 6,
+            "price": 896.5999755859375,
+            "strategy": "Paper-QuarterlyHarvest",
+            "total": 5379.6
         }
     ]
 }

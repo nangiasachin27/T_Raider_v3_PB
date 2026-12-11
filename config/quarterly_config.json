@@ -7,10 +7,10 @@
   "trailing_stop_pct": 0.1,
   "compound_mode": true,
   "original_capital": 100000.0,
-  "current_base_capital": 118466.21,
-  "highest_value": 128275.26725578308,
-  "quarter_start_date": "2026-11-11T09:51:21.227914",
-  "quarter_number": 7,
+  "current_base_capital": 128529.97,
+  "highest_value": 128529.97,
+  "quarter_start_date": "2026-12-11T09:51:23.476935",
+  "quarter_number": 8,
   "realized_pnl_history": [
     {
       "quarter": 1,
@@ -65,9 +65,18 @@
       "return_pct": 12.04,
       "harvest_date": "2026-11-11T09:51:21.227923",
       "compound_mode": true
+    },
+    {
+      "quarter": 7,
+      "start_capital": 118466.21,
+      "end_value": 128529.97,
+      "realized_pnl": 10063.76,
+      "return_pct": 8.5,
+      "harvest_date": "2026-12-11T09:51:23.476941",
+      "compound_mode": true
     }
   ],
-  "last_harvest_date": "2026-11-11T09:51:21.227923",
+  "last_harvest_date": "2026-12-11T09:51:23.476941",
   "paper_trading": true,
   "broker": "paper",
   "market": "INDIA",
