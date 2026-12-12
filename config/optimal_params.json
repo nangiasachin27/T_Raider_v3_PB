@@ -1,4 +1,39 @@
 {
+    "AUBANK.NS": {
+        "strategy": "MACD",
+        "params": {
+            "fast": 19,
+            "slow": 39,
+            "signal": 9
+        },
+        "expected_return": 63.7,
+        "sharpe_ratio": 0.557,
+        "max_drawdown": 5.29,
+        "stability_score": 92.5,
+        "folds_passed": 1,
+        "composite_score": 0.7128,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
+    },
+    "APLAPOLLO.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 10,
+            "threshold": 0.03
+        },
+        "expected_return": 25.63,
+        "sharpe_ratio": 0.19,
+        "max_drawdown": 14.39,
+        "stability_score": 78.7,
+        "folds_passed": 1,
+        "composite_score": 0.6192,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
+    },
     "360ONE.NS": {
         "strategy": "STRETCH",
         "params": {
@@ -8,95 +43,64 @@
         "expected_return": 29.06,
         "sharpe_ratio": 0.333,
         "max_drawdown": 14.02,
-        "stability_score": 97.8,
+        "stability_score": 97.2,
         "folds_passed": 1,
         "composite_score": 0.6322,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
-    },
-    "AUBANK.NS": {
-        "strategy": "MACD",
-        "params": {
-            "fast": 19,
-            "slow": 39,
-            "signal": 9
-        },
-        "expected_return": 64.25,
-        "sharpe_ratio": 0.358,
-        "max_drawdown": 5.29,
-        "stability_score": 85.3,
-        "folds_passed": 1,
-        "composite_score": 0.7037,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ABB.NS": {
-        "strategy": "NONE",
-        "params": {},
-        "expected_return": 0,
-        "sharpe_ratio": 0,
-        "max_drawdown": 100,
-        "stability_score": 0,
-        "folds_passed": 0,
-        "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "APLAPOLLO.NS": {
-        "strategy": "STRETCH",
+        "strategy": "RSI_DIVERGENCE",
         "params": {
-            "window": 10,
-            "threshold": 0.03
+            "rsi_period": 10,
+            "oversold": 25,
+            "overbought": 75
         },
-        "expected_return": 33.13,
-        "sharpe_ratio": 0.259,
-        "max_drawdown": 14.39,
-        "stability_score": 86.5,
+        "expected_return": 7.75,
+        "sharpe_ratio": 0.099,
+        "max_drawdown": 14.2,
+        "stability_score": 69.6,
         "folds_passed": 1,
-        "composite_score": 0.6338,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5882,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ADANIENSOL.NS": {
         "strategy": "BREAKOUT",
         "params": {
             "window": 10
         },
-        "expected_return": 13.9,
-        "sharpe_ratio": 0.189,
+        "expected_return": 12.8,
+        "sharpe_ratio": 0.166,
         "max_drawdown": 11.19,
-        "stability_score": 75.9,
+        "stability_score": 82.2,
         "folds_passed": 1,
-        "composite_score": 0.6079,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6051,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ADANIGREEN.NS": {
         "strategy": "STRETCH",
         "params": {
             "window": 10,
-            "threshold": 0.03
+            "threshold": 0.05
         },
-        "expected_return": 24.61,
-        "sharpe_ratio": 0.482,
-        "max_drawdown": 11.64,
-        "stability_score": 89.0,
+        "expected_return": 32.52,
+        "sharpe_ratio": 0.594,
+        "max_drawdown": 11.65,
+        "stability_score": 84.0,
         "folds_passed": 1,
-        "composite_score": 0.6377,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6552,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ADANIENT.NS": {
         "strategy": "NR7_SQUEEZE",
@@ -107,13 +111,13 @@
         "expected_return": 4.69,
         "sharpe_ratio": 0.119,
         "max_drawdown": 3.71,
-        "stability_score": 76.8,
+        "stability_score": 78.5,
         "folds_passed": 1,
         "composite_score": 0.6056,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ADANIPORTS.NS": {
         "strategy": "STRETCH",
@@ -124,13 +128,13 @@
         "expected_return": 22.96,
         "sharpe_ratio": 0.921,
         "max_drawdown": 2.12,
-        "stability_score": 99.8,
+        "stability_score": 99.9,
         "folds_passed": 1,
         "composite_score": 0.6762,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ATGL.NS": {
         "strategy": "STRETCH",
@@ -138,16 +142,16 @@
             "window": 10,
             "threshold": 0.05
         },
-        "expected_return": 33.19,
-        "sharpe_ratio": 0.624,
+        "expected_return": 17.33,
+        "sharpe_ratio": 0.472,
         "max_drawdown": 10.97,
-        "stability_score": 88.8,
+        "stability_score": 87.5,
         "folds_passed": 1,
-        "composite_score": 0.6591,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6277,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ADANIPOWER.NS": {
         "strategy": "STRETCH",
@@ -155,32 +159,32 @@
             "window": 10,
             "threshold": 0.03
         },
-        "expected_return": 39.26,
-        "sharpe_ratio": 2.968,
-        "max_drawdown": 0.0,
-        "stability_score": 100.0,
+        "expected_return": 26.72,
+        "sharpe_ratio": 0.455,
+        "max_drawdown": 12.09,
+        "stability_score": 99.1,
         "folds_passed": 1,
-        "composite_score": 0.8073,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6387,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ABCAPITAL.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 20
         },
-        "expected_return": 82.55,
-        "sharpe_ratio": 0.442,
-        "max_drawdown": 5.61,
-        "stability_score": 96.3,
+        "expected_return": 89.74,
+        "sharpe_ratio": 0.498,
+        "max_drawdown": 4.16,
+        "stability_score": 97.4,
         "folds_passed": 1,
-        "composite_score": 0.7347,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7512,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ALKEM.NS": {
         "strategy": "STRETCH",
@@ -194,27 +198,10 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.67,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
-    },
-    "AMBUJACEM.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 20,
-            "threshold": 0.03
-        },
-        "expected_return": 18.95,
-        "sharpe_ratio": 1.094,
-        "max_drawdown": 0.69,
-        "stability_score": 100.0,
-        "folds_passed": 1,
-        "composite_score": 0.6818,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "APOLLOHOSP.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -223,33 +210,49 @@
             "oversold": 25,
             "overbought": 75
         },
-        "expected_return": 20.91,
+        "expected_return": 18.48,
         "sharpe_ratio": 0.849,
         "max_drawdown": 1.42,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.671,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6673,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "AMBUJACEM.NS": {
+        "strategy": "BREAKOUT",
+        "params": {
+            "window": 10
+        },
+        "expected_return": 2.99,
+        "sharpe_ratio": 0.04,
+        "max_drawdown": 7.34,
+        "stability_score": 79.8,
+        "folds_passed": 1,
+        "composite_score": 0.5918,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "ASHOKLEY.NS": {
         "strategy": "STRETCH",
         "params": {
-            "window": 20,
-            "threshold": 0.03
+            "window": 10,
+            "threshold": 0.02
         },
-        "expected_return": 39.23,
-        "sharpe_ratio": 1.419,
-        "max_drawdown": 0.0,
+        "expected_return": 35.14,
+        "sharpe_ratio": 0.864,
+        "max_drawdown": 2.76,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7298,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6904,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ASIANPAINT.NS": {
         "strategy": "NR7_SQUEEZE",
@@ -260,30 +263,13 @@
         "expected_return": 12.78,
         "sharpe_ratio": 0.292,
         "max_drawdown": 5.42,
-        "stability_score": 72.0,
+        "stability_score": 70.3,
         "folds_passed": 1,
         "composite_score": 0.6229,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "ASTRAL.NS": {
-        "strategy": "NR7_SQUEEZE",
-        "params": {
-            "lookback": 4,
-            "breakout_window": 2
-        },
-        "expected_return": 1.77,
-        "sharpe_ratio": 0.055,
-        "max_drawdown": 5.78,
-        "stability_score": 60.3,
-        "folds_passed": 1,
-        "composite_score": 0.5938,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "AUROPHARMA.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -295,13 +281,30 @@
         "expected_return": 33.66,
         "sharpe_ratio": 0.652,
         "max_drawdown": 9.62,
-        "stability_score": 98.3,
+        "stability_score": 99.4,
         "folds_passed": 1,
         "composite_score": 0.6638,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "ASTRAL.NS": {
+        "strategy": "NR7_SQUEEZE",
+        "params": {
+            "lookback": 4,
+            "breakout_window": 2
+        },
+        "expected_return": 1.77,
+        "sharpe_ratio": 0.055,
+        "max_drawdown": 5.78,
+        "stability_score": 58.0,
+        "folds_passed": 1,
+        "composite_score": 0.5938,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "DMART.NS": {
         "strategy": "RSI",
@@ -310,16 +313,16 @@
             "buy": 35,
             "sell": 70
         },
-        "expected_return": 53.22,
-        "sharpe_ratio": 0.848,
+        "expected_return": 48.24,
+        "sharpe_ratio": 0.833,
         "max_drawdown": 10.56,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7011,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6929,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "AXISBANK.NS": {
         "strategy": "MACD",
@@ -328,34 +331,32 @@
             "slow": 39,
             "signal": 9
         },
-        "expected_return": 19.71,
-        "sharpe_ratio": 0.528,
-        "max_drawdown": 2.8,
+        "expected_return": 21.66,
+        "sharpe_ratio": 0.613,
+        "max_drawdown": 2.31,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6504,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6585,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BSE.NS": {
-        "strategy": "MACD",
+        "strategy": "OBV_MOMENTUM",
         "params": {
-            "fast": 8,
-            "slow": 21,
-            "signal": 5
+            "ema_period": 14
         },
-        "expected_return": 47.45,
-        "sharpe_ratio": 0.208,
-        "max_drawdown": 21.22,
-        "stability_score": 69.9,
+        "expected_return": 34.63,
+        "sharpe_ratio": 0.185,
+        "max_drawdown": 19.04,
+        "stability_score": 71.9,
         "folds_passed": 1,
-        "composite_score": 0.6391,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6231,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BAJAJ-AUTO.NS": {
         "strategy": "STRETCH",
@@ -363,48 +364,48 @@
             "window": 20,
             "threshold": 0.03
         },
-        "expected_return": 26.12,
+        "expected_return": 24.39,
         "sharpe_ratio": 0.445,
         "max_drawdown": 13.36,
-        "stability_score": 73.7,
+        "stability_score": 74.2,
         "folds_passed": 1,
-        "composite_score": 0.6347,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6321,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BAJFINANCE.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 50
         },
-        "expected_return": 29.34,
-        "sharpe_ratio": 0.329,
+        "expected_return": 25.3,
+        "sharpe_ratio": 0.334,
         "max_drawdown": 6.39,
-        "stability_score": 92.3,
+        "stability_score": 88.2,
         "folds_passed": 1,
-        "composite_score": 0.6477,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6419,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BAJAJFINSV.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 50
         },
-        "expected_return": 4.33,
-        "sharpe_ratio": -0.007,
-        "max_drawdown": 5.55,
-        "stability_score": 75.7,
+        "expected_return": 3.67,
+        "sharpe_ratio": -0.081,
+        "max_drawdown": 6.21,
+        "stability_score": 81.0,
         "folds_passed": 1,
-        "composite_score": 0.5951,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.589,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BAJAJHLDNG.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -413,50 +414,50 @@
             "oversold": 25,
             "overbought": 75
         },
-        "expected_return": 56.08,
+        "expected_return": 56.27,
         "sharpe_ratio": 1.466,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7574,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7577,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BANKBARODA.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 14
         },
-        "expected_return": 30.97,
-        "sharpe_ratio": 0.297,
+        "expected_return": 30.0,
+        "sharpe_ratio": 0.338,
         "max_drawdown": 4.03,
-        "stability_score": 92.5,
+        "stability_score": 93.5,
         "folds_passed": 1,
-        "composite_score": 0.6532,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6538,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BDL.NS": {
-        "strategy": "RSI",
+        "strategy": "MACD",
         "params": {
-            "window": 10,
-            "buy": 35,
-            "sell": 65
+            "fast": 19,
+            "slow": 39,
+            "signal": 14
         },
-        "expected_return": 35.74,
-        "sharpe_ratio": 0.742,
-        "max_drawdown": 10.18,
-        "stability_score": 93.4,
+        "expected_return": 27.57,
+        "sharpe_ratio": 0.207,
+        "max_drawdown": 17.92,
+        "stability_score": 77.4,
         "folds_passed": 1,
-        "composite_score": 0.6704,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6159,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BANKINDIA.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -465,101 +466,83 @@
             "oversold": 25,
             "overbought": 75
         },
-        "expected_return": 27.8,
+        "expected_return": 29.03,
         "sharpe_ratio": 1.234,
         "max_drawdown": 1.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7014,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7033,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BEL.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 20
         },
-        "expected_return": 46.39,
-        "sharpe_ratio": 0.349,
-        "max_drawdown": 9.43,
-        "stability_score": 94.7,
+        "expected_return": 47.53,
+        "sharpe_ratio": 0.374,
+        "max_drawdown": 8.77,
+        "stability_score": 97.7,
         "folds_passed": 1,
-        "composite_score": 0.6682,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6725,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BHARATFORG.NS": {
-        "strategy": "NR7_SQUEEZE",
+        "strategy": "OBV_MOMENTUM",
         "params": {
-            "lookback": 4,
-            "breakout_window": 2
+            "ema_period": 14
         },
-        "expected_return": 15.69,
-        "sharpe_ratio": 0.232,
-        "max_drawdown": 8.22,
-        "stability_score": 74.9,
+        "expected_return": 22.08,
+        "sharpe_ratio": 0.31,
+        "max_drawdown": 7.53,
+        "stability_score": 79.0,
         "folds_passed": 1,
-        "composite_score": 0.6187,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6336,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
-    },
-    "BHEL.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 20,
-            "threshold": 0.02
-        },
-        "expected_return": 22.09,
-        "sharpe_ratio": 0.447,
-        "max_drawdown": 12.05,
-        "stability_score": 89.3,
-        "folds_passed": 1,
-        "composite_score": 0.6314,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BPCL.NS": {
-        "strategy": "MACD",
-        "params": {
-            "fast": 19,
-            "slow": 39,
-            "signal": 9
-        },
-        "expected_return": 24.56,
-        "sharpe_ratio": 0.406,
-        "max_drawdown": 9.42,
-        "stability_score": 92.0,
-        "folds_passed": 1,
-        "composite_score": 0.6383,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "BIOCON.NS": {
         "strategy": "STRETCH",
         "params": {
             "window": 10,
-            "threshold": 0.05
+            "threshold": 0.02
         },
-        "expected_return": 33.32,
-        "sharpe_ratio": 0.652,
-        "max_drawdown": 10.91,
-        "stability_score": 93.6,
+        "expected_return": 14.42,
+        "sharpe_ratio": 0.592,
+        "max_drawdown": 1.83,
+        "stability_score": 99.5,
         "folds_passed": 1,
-        "composite_score": 0.6608,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6476,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "BHEL.NS": {
+        "strategy": "ATR_BREAKOUT",
+        "params": {
+            "lookback": 15,
+            "atr_period": 10,
+            "atr_multiplier": 2.5
+        },
+        "expected_return": 25.31,
+        "sharpe_ratio": 0.778,
+        "max_drawdown": 3.06,
+        "stability_score": 93.1,
+        "folds_passed": 1,
+        "composite_score": 0.6708,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "BHARTIARTL.NS": {
         "strategy": "STRETCH",
@@ -567,49 +550,62 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 33.81,
-        "sharpe_ratio": 1.259,
+        "expected_return": 25.24,
+        "sharpe_ratio": 1.128,
         "max_drawdown": 1.21,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7112,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6918,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "BIOCON.NS": {
+        "strategy": "NONE",
+        "params": {},
+        "expected_return": 0,
+        "sharpe_ratio": 0,
+        "max_drawdown": 100,
+        "stability_score": 0,
+        "folds_passed": 0,
+        "composite_score": -999,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "BLUESTARCO.NS": {
-        "strategy": "STRETCH",
+        "strategy": "OBV_MOMENTUM",
         "params": {
-            "window": 10,
-            "threshold": 0.02
+            "ema_period": 50
         },
-        "expected_return": 15.64,
-        "sharpe_ratio": 0.328,
-        "max_drawdown": 12.16,
-        "stability_score": 92.1,
+        "expected_return": 9.75,
+        "sharpe_ratio": 0.151,
+        "max_drawdown": 8.11,
+        "stability_score": 62.6,
         "folds_passed": 1,
-        "composite_score": 0.6156,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6059,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BOSCHLTD.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 30
         },
-        "expected_return": 28.86,
-        "sharpe_ratio": 0.415,
-        "max_drawdown": 5.29,
-        "stability_score": 94.8,
+        "expected_return": 29.69,
+        "sharpe_ratio": 0.411,
+        "max_drawdown": 4.0,
+        "stability_score": 89.9,
         "folds_passed": 1,
-        "composite_score": 0.6535,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6571,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BRITANNIA.NS": {
         "strategy": "STRETCH",
@@ -617,16 +613,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 27.41,
-        "sharpe_ratio": 1.17,
+        "expected_return": 21.91,
+        "sharpe_ratio": 1.034,
         "max_drawdown": 2.25,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6951,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.68,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "CGPOWER.NS": {
         "strategy": "VOLATILITY",
@@ -634,16 +630,16 @@
             "window": 10,
             "num_std": 1.5
         },
-        "expected_return": 8.29,
-        "sharpe_ratio": 0.307,
-        "max_drawdown": 15.56,
-        "stability_score": 83.0,
+        "expected_return": 18.01,
+        "sharpe_ratio": 0.281,
+        "max_drawdown": 10.77,
+        "stability_score": 93.9,
         "folds_passed": 1,
-        "composite_score": 0.5967,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6195,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "CANBK.NS": {
         "strategy": "STRETCH",
@@ -651,16 +647,16 @@
             "window": 10,
             "threshold": 0.03
         },
-        "expected_return": 37.58,
+        "expected_return": 40.83,
         "sharpe_ratio": 1.295,
         "max_drawdown": 1.53,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7181,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7229,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "CHOLAFIN.NS": {
         "strategy": "STRETCH",
@@ -674,10 +670,10 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.7325,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "CIPLA.NS": {
         "strategy": "NONE",
@@ -688,10 +684,10 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "COALINDIA.NS": {
         "strategy": "STRETCH",
@@ -699,69 +695,64 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 29.31,
-        "sharpe_ratio": 2.186,
+        "expected_return": 32.28,
+        "sharpe_ratio": 2.009,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7533,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7488,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "COCHINSHIP.NS": {
-        "strategy": "MACD",
+        "strategy": "OBV_MOMENTUM",
         "params": {
-            "fast": 19,
-            "slow": 39,
-            "signal": 14
+            "ema_period": 14
         },
-        "expected_return": 40.85,
-        "sharpe_ratio": 0.347,
-        "max_drawdown": 13.93,
-        "stability_score": 82.0,
+        "expected_return": 28.01,
+        "sharpe_ratio": 0.158,
+        "max_drawdown": 15.76,
+        "stability_score": 79.7,
         "folds_passed": 1,
-        "composite_score": 0.6507,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6184,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "COFORGE.NS": {
-        "strategy": "RSI",
+        "strategy": "ATR_BREAKOUT",
         "params": {
-            "window": 10,
-            "buy": 30,
-            "sell": 65
+            "lookback": 15,
+            "atr_period": 10,
+            "atr_multiplier": 2.5
         },
-        "expected_return": 31.83,
-        "sharpe_ratio": 0.591,
-        "max_drawdown": 10.46,
-        "stability_score": 95.0,
+        "expected_return": 4.9,
+        "sharpe_ratio": 0.087,
+        "max_drawdown": 11.7,
+        "stability_score": 58.8,
         "folds_passed": 1,
-        "composite_score": 0.6564,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5883,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "COLPAL.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 20,
-            "threshold": 0.02
-        },
-        "expected_return": 2.17,
-        "sharpe_ratio": 0.014,
-        "max_drawdown": 10.53,
-        "stability_score": 56.0,
-        "folds_passed": 1,
-        "composite_score": 0.5829,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "strategy": "NONE",
+        "params": {},
+        "expected_return": 0,
+        "sharpe_ratio": 0,
+        "max_drawdown": 100,
+        "stability_score": 0,
+        "folds_passed": 0,
+        "composite_score": -999,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "CONCOR.NS": {
         "strategy": "STRETCH",
@@ -769,16 +760,16 @@
             "window": 20,
             "threshold": 0.03
         },
-        "expected_return": 7.05,
+        "expected_return": 7.53,
         "sharpe_ratio": 0.171,
         "max_drawdown": 13.06,
-        "stability_score": 85.7,
+        "stability_score": 85.5,
         "folds_passed": 1,
-        "composite_score": 0.593,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5937,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "COROMANDEL.NS": {
         "strategy": "STRETCH",
@@ -792,43 +783,43 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.7528,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "CUMMINSIND.NS": {
         "strategy": "BREAKOUT",
         "params": {
             "window": 10
         },
-        "expected_return": 27.94,
+        "expected_return": 26.95,
         "sharpe_ratio": 0.379,
         "max_drawdown": 12.95,
-        "stability_score": 82.9,
+        "stability_score": 83.5,
         "folds_passed": 1,
-        "composite_score": 0.635,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6335,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "DLF.NS": {
-        "strategy": "NR7_SQUEEZE",
+        "strategy": "STRETCH",
         "params": {
-            "lookback": 4,
-            "breakout_window": 2
+            "window": 20,
+            "threshold": 0.03
         },
-        "expected_return": 7.41,
-        "sharpe_ratio": 0.114,
-        "max_drawdown": 7.6,
-        "stability_score": 81.2,
+        "expected_return": 7.04,
+        "sharpe_ratio": 0.299,
+        "max_drawdown": 10.55,
+        "stability_score": 95.1,
         "folds_passed": 1,
-        "composite_score": 0.6016,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6044,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "DABUR.NS": {
         "strategy": "STRETCH",
@@ -836,16 +827,16 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 17.65,
+        "expected_return": 17.09,
         "sharpe_ratio": 0.694,
         "max_drawdown": 2.24,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6567,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6559,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "DIVISLAB.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -854,16 +845,16 @@
             "oversold": 25,
             "overbought": 75
         },
-        "expected_return": 17.34,
+        "expected_return": 15.1,
         "sharpe_ratio": 0.421,
         "max_drawdown": 10.33,
-        "stability_score": 65.5,
+        "stability_score": 64.6,
         "folds_passed": 1,
-        "composite_score": 0.6264,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.623,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "DIXON.NS": {
         "strategy": "STRETCH",
@@ -871,16 +862,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 16.5,
+        "expected_return": 9.6,
         "sharpe_ratio": 0.313,
         "max_drawdown": 10.48,
-        "stability_score": 95.1,
+        "stability_score": 96.3,
         "folds_passed": 1,
-        "composite_score": 0.6195,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6091,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "DRREDDY.NS": {
         "strategy": "RSI",
@@ -892,47 +883,63 @@
         "expected_return": 11.25,
         "sharpe_ratio": 0.262,
         "max_drawdown": 10.76,
-        "stability_score": 86.2,
+        "stability_score": 84.7,
         "folds_passed": 1,
         "composite_score": 0.6084,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "EICHERMOT.NS": {
-        "strategy": "RSI_DIVERGENCE",
+        "strategy": "STRETCH",
         "params": {
-            "rsi_period": 10,
-            "oversold": 25,
-            "overbought": 75
+            "window": 20,
+            "threshold": 0.02
         },
-        "expected_return": 38.69,
-        "sharpe_ratio": 1.987,
+        "expected_return": 21.67,
+        "sharpe_ratio": 2.251,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7574,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.745,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ETERNAL.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 30
         },
-        "expected_return": 33.56,
-        "sharpe_ratio": 0.332,
-        "max_drawdown": 8.35,
-        "stability_score": 81.1,
+        "expected_return": 42.43,
+        "sharpe_ratio": 0.499,
+        "max_drawdown": 2.33,
+        "stability_score": 99.0,
         "folds_passed": 1,
-        "composite_score": 0.6502,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.684,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "EXIDEIND.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 20,
+            "threshold": 0.02
+        },
+        "expected_return": 13.98,
+        "sharpe_ratio": 0.248,
+        "max_drawdown": 10.18,
+        "stability_score": 89.7,
+        "folds_passed": 1,
+        "composite_score": 0.613,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "NYKAA.NS": {
         "strategy": "NONE",
@@ -943,60 +950,40 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "EXIDEIND.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 20,
-            "threshold": 0.02
-        },
-        "expected_return": 15.53,
-        "sharpe_ratio": 0.248,
-        "max_drawdown": 10.18,
-        "stability_score": 89.7,
-        "folds_passed": 1,
-        "composite_score": 0.6153,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "FEDERALBNK.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 20,
-            "threshold": 0.02
-        },
-        "expected_return": 0.81,
-        "sharpe_ratio": -0.023,
-        "max_drawdown": 10.26,
-        "stability_score": 61.2,
-        "folds_passed": 1,
-        "composite_score": 0.5796,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "strategy": "NONE",
+        "params": {},
+        "expected_return": 0,
+        "sharpe_ratio": 0,
+        "max_drawdown": 100,
+        "stability_score": 0,
+        "folds_passed": 0,
+        "composite_score": -999,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "FORTIS.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 30
         },
-        "expected_return": 25.46,
-        "sharpe_ratio": 0.276,
-        "max_drawdown": 12.61,
-        "stability_score": 80.2,
+        "expected_return": 28.23,
+        "sharpe_ratio": 0.43,
+        "max_drawdown": 5.43,
+        "stability_score": 90.9,
         "folds_passed": 1,
-        "composite_score": 0.6268,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.653,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "GAIL.NS": {
         "strategy": "STRETCH",
@@ -1004,16 +991,16 @@
             "window": 10,
             "threshold": 0.03
         },
-        "expected_return": 15.73,
+        "expected_return": 11.0,
         "sharpe_ratio": 0.25,
         "max_drawdown": 11.35,
-        "stability_score": 91.9,
+        "stability_score": 92.0,
         "folds_passed": 1,
-        "composite_score": 0.6134,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6063,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "GVT&D.NS": {
         "strategy": "BREAKOUT",
@@ -1026,10 +1013,10 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.7191,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "GMRAIRPORT.NS": {
         "strategy": "STRETCH",
@@ -1037,33 +1024,34 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 22.27,
+        "expected_return": 24.39,
         "sharpe_ratio": 1.969,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7319,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7351,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "GLENMARK.NS": {
-        "strategy": "NR7_SQUEEZE",
+        "strategy": "MACD",
         "params": {
-            "lookback": 4,
-            "breakout_window": 2
+            "fast": 8,
+            "slow": 21,
+            "signal": 5
         },
-        "expected_return": 46.31,
-        "sharpe_ratio": 0.541,
-        "max_drawdown": 4.03,
-        "stability_score": 98.6,
+        "expected_return": 49.0,
+        "sharpe_ratio": 0.43,
+        "max_drawdown": 7.51,
+        "stability_score": 97.5,
         "folds_passed": 1,
-        "composite_score": 0.6885,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.68,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "GODFRYPHLP.NS": {
         "strategy": "MACD",
@@ -1072,16 +1060,16 @@
             "slow": 39,
             "signal": 9
         },
-        "expected_return": 53.29,
-        "sharpe_ratio": 0.393,
+        "expected_return": 58.62,
+        "sharpe_ratio": 0.429,
         "max_drawdown": 14.21,
-        "stability_score": 88.1,
+        "stability_score": 89.7,
         "folds_passed": 1,
-        "composite_score": 0.6712,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.681,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "GODREJCP.NS": {
         "strategy": "STRETCH",
@@ -1089,16 +1077,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 10.18,
+        "expected_return": 9.86,
         "sharpe_ratio": 0.287,
         "max_drawdown": 3.76,
-        "stability_score": 92.3,
+        "stability_score": 92.2,
         "folds_passed": 1,
-        "composite_score": 0.6221,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6216,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "GODREJPROP.NS": {
         "strategy": "STRETCH",
@@ -1106,16 +1094,34 @@
             "window": 10,
             "threshold": 0.05
         },
-        "expected_return": 16.0,
+        "expected_return": 12.98,
         "sharpe_ratio": 0.324,
         "max_drawdown": 14.21,
-        "stability_score": 92.3,
+        "stability_score": 90.8,
         "folds_passed": 1,
-        "composite_score": 0.6118,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6073,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "HCLTECH.NS": {
+        "strategy": "MACD",
+        "params": {
+            "fast": 8,
+            "slow": 21,
+            "signal": 5
+        },
+        "expected_return": 2.81,
+        "sharpe_ratio": 0.043,
+        "max_drawdown": 14.37,
+        "stability_score": 56.0,
+        "folds_passed": 1,
+        "composite_score": 0.5776,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "GRASIM.NS": {
         "strategy": "STRETCH",
@@ -1123,81 +1129,67 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 39.56,
+        "expected_return": 40.12,
         "sharpe_ratio": 1.805,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7496,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7504,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "HCLTECH.NS": {
-        "strategy": "NONE",
-        "params": {},
-        "expected_return": 0,
-        "sharpe_ratio": 0,
-        "max_drawdown": 100,
-        "stability_score": 0,
-        "folds_passed": 0,
-        "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "HDFCAMC.NS": {
         "strategy": "STRETCH",
         "params": {
             "window": 10,
-            "threshold": 0.03
+            "threshold": 0.02
         },
-        "expected_return": 23.58,
-        "sharpe_ratio": 0.6,
-        "max_drawdown": 10.23,
-        "stability_score": 98.3,
+        "expected_return": 28.1,
+        "sharpe_ratio": 1.41,
+        "max_drawdown": 2.78,
+        "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6449,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7071,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "HDFCBANK.NS": {
-        "strategy": "BREAKOUT",
-        "params": {
-            "window": 15
-        },
-        "expected_return": 3.2,
-        "sharpe_ratio": 0.004,
-        "max_drawdown": 5.66,
-        "stability_score": 76.9,
-        "folds_passed": 1,
-        "composite_score": 0.5937,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "HDFCLIFE.NS": {
         "strategy": "MACD",
         "params": {
             "fast": 19,
             "slow": 39,
             "signal": 14
         },
-        "expected_return": 4.6,
-        "sharpe_ratio": 0.047,
-        "max_drawdown": 8.93,
-        "stability_score": 69.5,
+        "expected_return": 6.8,
+        "sharpe_ratio": 0.139,
+        "max_drawdown": 3.06,
+        "stability_score": 79.6,
         "folds_passed": 1,
-        "composite_score": 0.5914,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.611,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "HDFCLIFE.NS": {
+        "strategy": "BREAKOUT",
+        "params": {
+            "window": 10
+        },
+        "expected_return": 2.22,
+        "sharpe_ratio": -0.012,
+        "max_drawdown": 7.42,
+        "stability_score": 65.1,
+        "folds_passed": 1,
+        "composite_score": 0.5879,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "HAVELLS.NS": {
         "strategy": "STRETCH",
@@ -1205,32 +1197,34 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 1.9,
+        "expected_return": 1.7,
         "sharpe_ratio": 0.297,
         "max_drawdown": 4.61,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6085,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6082,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "HEROMOTOCO.NS": {
-        "strategy": "OBV_MOMENTUM",
+        "strategy": "MACD",
         "params": {
-            "ema_period": 14
+            "fast": 19,
+            "slow": 39,
+            "signal": 14
         },
-        "expected_return": 44.85,
-        "sharpe_ratio": 0.315,
-        "max_drawdown": 4.25,
-        "stability_score": 87.1,
+        "expected_return": 33.38,
+        "sharpe_ratio": 0.55,
+        "max_drawdown": 6.02,
+        "stability_score": 92.6,
         "folds_passed": 1,
-        "composite_score": 0.6745,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6655,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "HINDALCO.NS": {
         "strategy": "MACD",
@@ -1239,16 +1233,16 @@
             "slow": 21,
             "signal": 5
         },
-        "expected_return": 26.32,
+        "expected_return": 27.27,
         "sharpe_ratio": 0.395,
         "max_drawdown": 5.35,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6485,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6499,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "HAL.NS": {
         "strategy": "MACD",
@@ -1257,52 +1251,68 @@
             "slow": 39,
             "signal": 9
         },
-        "expected_return": 27.28,
-        "sharpe_ratio": 0.238,
-        "max_drawdown": 13.4,
-        "stability_score": 81.7,
+        "expected_return": 30.44,
+        "sharpe_ratio": 0.249,
+        "max_drawdown": 12.29,
+        "stability_score": 82.6,
         "folds_passed": 1,
-        "composite_score": 0.626,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6335,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "HINDPETRO.NS": {
-        "strategy": "MACD",
-        "params": {
-            "fast": 19,
-            "slow": 39,
-            "signal": 14
-        },
-        "expected_return": 25.48,
-        "sharpe_ratio": 0.483,
-        "max_drawdown": 2.76,
-        "stability_score": 99.4,
-        "folds_passed": 1,
-        "composite_score": 0.6568,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "HINDUNILVR.NS": {
-        "strategy": "RSI",
+        "strategy": "RSI_DIVERGENCE",
         "params": {
-            "window": 10,
-            "buy": 35,
-            "sell": 65
+            "rsi_period": 10,
+            "oversold": 25,
+            "overbought": 75
         },
-        "expected_return": 19.52,
-        "sharpe_ratio": 1.118,
-        "max_drawdown": 1.32,
+        "expected_return": 24.05,
+        "sharpe_ratio": 0.885,
+        "max_drawdown": 2.89,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6826,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6745,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "HINDPETRO.NS": {
+        "strategy": "BREAKOUT",
+        "params": {
+            "window": 10
+        },
+        "expected_return": 27.82,
+        "sharpe_ratio": 0.818,
+        "max_drawdown": 2.36,
+        "stability_score": 98.1,
+        "folds_passed": 1,
+        "composite_score": 0.6779,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
+    },
+    "HYUNDAI.NS": {
+        "strategy": "MACD",
+        "params": {
+            "fast": 8,
+            "slow": 21,
+            "signal": 5
+        },
+        "expected_return": -3.56,
+        "sharpe_ratio": -0.186,
+        "max_drawdown": 4.11,
+        "stability_score": 60.6,
+        "folds_passed": 1,
+        "composite_score": 0.5771,
+        "data_start": "2024-10-22",
+        "data_end": "2026-12-11",
+        "data_rows": 530,
+        "optimized_on": "2026-12-12"
     },
     "HINDZINC.NS": {
         "strategy": "STRETCH",
@@ -1310,30 +1320,16 @@
             "window": 10,
             "threshold": 0.03
         },
-        "expected_return": 37.59,
-        "sharpe_ratio": 0.813,
-        "max_drawdown": 2.32,
+        "expected_return": 40.94,
+        "sharpe_ratio": 1.099,
+        "max_drawdown": 2.01,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6924,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7124,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "HYUNDAI.NS": {
-        "strategy": "NONE",
-        "params": {},
-        "expected_return": 0,
-        "sharpe_ratio": 0,
-        "max_drawdown": 100,
-        "stability_score": 0,
-        "folds_passed": 0,
-        "composite_score": -999,
-        "data_start": "2024-10-22",
-        "data_end": "2026-12-04",
-        "data_rows": 525,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "POWERINDIA.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -1348,10 +1344,10 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.7104,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "HUDCO.NS": {
         "strategy": "STRETCH",
@@ -1359,33 +1355,16 @@
             "window": 10,
             "threshold": 0.03
         },
-        "expected_return": 16.07,
-        "sharpe_ratio": 0.202,
-        "max_drawdown": 11.62,
-        "stability_score": 80.3,
+        "expected_return": 10.06,
+        "sharpe_ratio": 0.22,
+        "max_drawdown": 11.49,
+        "stability_score": 83.6,
         "folds_passed": 1,
-        "composite_score": 0.611,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6031,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "ICICIBANK.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 10,
-            "threshold": 0.02
-        },
-        "expected_return": 10.51,
-        "sharpe_ratio": 0.384,
-        "max_drawdown": 2.93,
-        "stability_score": 97.0,
-        "folds_passed": 1,
-        "composite_score": 0.6291,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ICICIGI.NS": {
         "strategy": "STRETCH",
@@ -1393,33 +1372,49 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 22.68,
+        "expected_return": 20.11,
         "sharpe_ratio": 0.691,
         "max_drawdown": 3.45,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6617,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6578,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "ICICIBANK.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 10,
+            "threshold": 0.02
+        },
+        "expected_return": 15.67,
+        "sharpe_ratio": 0.922,
+        "max_drawdown": 1.32,
+        "stability_score": 100.0,
+        "folds_passed": 1,
+        "composite_score": 0.667,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "IDFCFIRSTB.NS": {
-        "strategy": "NR7_SQUEEZE",
+        "strategy": "BREAKOUT",
         "params": {
-            "lookback": 4,
-            "breakout_window": 2
+            "window": 15
         },
-        "expected_return": 2.64,
-        "sharpe_ratio": 0.052,
-        "max_drawdown": 8.84,
-        "stability_score": 72.8,
+        "expected_return": 10.13,
+        "sharpe_ratio": 0.195,
+        "max_drawdown": 7.81,
+        "stability_score": 75.2,
         "folds_passed": 1,
-        "composite_score": 0.5889,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6093,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ITC.NS": {
         "strategy": "NONE",
@@ -1430,10 +1425,10 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "INDIANB.NS": {
         "strategy": "STRETCH",
@@ -1441,65 +1436,66 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 27.56,
+        "expected_return": 24.59,
         "sharpe_ratio": 2.332,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7579,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7535,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "INDHOTEL.NS": {
         "strategy": "STRETCH",
         "params": {
             "window": 20,
-            "threshold": 0.03
+            "threshold": 0.02
         },
-        "expected_return": 20.15,
-        "sharpe_ratio": 0.592,
-        "max_drawdown": 2.44,
+        "expected_return": 28.33,
+        "sharpe_ratio": 0.816,
+        "max_drawdown": 0.92,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.655,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6815,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "IOC.NS": {
-        "strategy": "MACD",
+        "strategy": "BREAKOUT",
         "params": {
-            "fast": 19,
-            "slow": 39,
-            "signal": 14
+            "window": 10
         },
-        "expected_return": 20.11,
-        "sharpe_ratio": 0.406,
-        "max_drawdown": 3.32,
-        "stability_score": 95.8,
+        "expected_return": 14.55,
+        "sharpe_ratio": 0.33,
+        "max_drawdown": 6.03,
+        "stability_score": 84.5,
         "folds_passed": 1,
-        "composite_score": 0.6438,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6263,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "IRCTC.NS": {
-        "strategy": "NONE",
-        "params": {},
-        "expected_return": 0,
-        "sharpe_ratio": 0,
-        "max_drawdown": 100,
-        "stability_score": 0,
-        "folds_passed": 0,
-        "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "strategy": "STRETCH",
+        "params": {
+            "window": 10,
+            "threshold": 0.03
+        },
+        "expected_return": 0.58,
+        "sharpe_ratio": -0.037,
+        "max_drawdown": 10.46,
+        "stability_score": 63.6,
+        "folds_passed": 1,
+        "composite_score": 0.5781,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "IREDA.NS": {
         "strategy": "NONE",
@@ -1511,9 +1507,9 @@
         "folds_passed": 0,
         "composite_score": -999,
         "data_start": "2023-11-29",
-        "data_end": "2026-12-04",
-        "data_rows": 745,
-        "optimized_on": "2026-12-05"
+        "data_end": "2026-12-11",
+        "data_rows": 750,
+        "optimized_on": "2026-12-12"
     },
     "IRFC.NS": {
         "strategy": "NONE",
@@ -1524,10 +1520,10 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "INDUSTOWER.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -1539,27 +1535,29 @@
         "expected_return": 46.66,
         "sharpe_ratio": 0.646,
         "max_drawdown": 12.56,
-        "stability_score": 86.4,
+        "stability_score": 88.5,
         "folds_passed": 1,
         "composite_score": 0.6772,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "INDUSINDBK.NS": {
-        "strategy": "NONE",
-        "params": {},
-        "expected_return": 0,
-        "sharpe_ratio": 0,
-        "max_drawdown": 100,
-        "stability_score": 0,
-        "folds_passed": 0,
-        "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "strategy": "OBV_MOMENTUM",
+        "params": {
+            "ema_period": 50
+        },
+        "expected_return": 17.64,
+        "sharpe_ratio": -0.063,
+        "max_drawdown": 10.23,
+        "stability_score": 64.4,
+        "folds_passed": 1,
+        "composite_score": 0.6029,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "NAUKRI.NS": {
         "strategy": "STRETCH",
@@ -1567,16 +1565,16 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 10.4,
-        "sharpe_ratio": 0.144,
-        "max_drawdown": 23.15,
-        "stability_score": 91.6,
+        "expected_return": 28.68,
+        "sharpe_ratio": 0.528,
+        "max_drawdown": 10.41,
+        "stability_score": 99.7,
         "folds_passed": 1,
-        "composite_score": 0.5765,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6486,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "INFY.NS": {
         "strategy": "NR7_SQUEEZE",
@@ -1584,33 +1582,34 @@
             "lookback": 4,
             "breakout_window": 2
         },
-        "expected_return": 3.33,
+        "expected_return": 5.86,
         "sharpe_ratio": 0.046,
         "max_drawdown": 4.55,
-        "stability_score": 73.6,
+        "stability_score": 72.1,
         "folds_passed": 1,
-        "composite_score": 0.5982,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.602,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "INDIGO.NS": {
-        "strategy": "STRETCH",
+        "strategy": "MACD",
         "params": {
-            "window": 20,
-            "threshold": 0.02
+            "fast": 8,
+            "slow": 21,
+            "signal": 5
         },
-        "expected_return": 21.03,
-        "sharpe_ratio": 1.554,
-        "max_drawdown": 0.0,
-        "stability_score": 100.0,
+        "expected_return": 16.2,
+        "sharpe_ratio": 0.203,
+        "max_drawdown": 5.43,
+        "stability_score": 80.7,
         "folds_passed": 1,
-        "composite_score": 0.7092,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6236,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "JSWENERGY.NS": {
         "strategy": "STRETCH",
@@ -1618,16 +1617,16 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 11.6,
-        "sharpe_ratio": 1.198,
-        "max_drawdown": 0.7,
-        "stability_score": 100.0,
+        "expected_return": 8.15,
+        "sharpe_ratio": 0.188,
+        "max_drawdown": 10.65,
+        "stability_score": 86.5,
         "folds_passed": 1,
-        "composite_score": 0.6759,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6003,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "JSWSTEEL.NS": {
         "strategy": "STRETCH",
@@ -1635,16 +1634,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 33.33,
+        "expected_return": 27.12,
         "sharpe_ratio": 3.062,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.8031,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7938,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "JINDALSTEL.NS": {
         "strategy": "STRETCH",
@@ -1652,16 +1651,16 @@
             "window": 10,
             "threshold": 0.03
         },
-        "expected_return": 19.3,
+        "expected_return": 16.28,
         "sharpe_ratio": 0.486,
         "max_drawdown": 9.89,
-        "stability_score": 91.7,
+        "stability_score": 90.7,
         "folds_passed": 1,
-        "composite_score": 0.6335,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.629,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "JIOFIN.NS": {
         "strategy": "NONE",
@@ -1673,9 +1672,9 @@
         "folds_passed": 0,
         "composite_score": -999,
         "data_start": "2023-08-21",
-        "data_end": "2026-12-04",
-        "data_rows": 812,
-        "optimized_on": "2026-12-05"
+        "data_end": "2026-12-11",
+        "data_rows": 817,
+        "optimized_on": "2026-12-12"
     },
     "JUBLFOOD.NS": {
         "strategy": "NONE",
@@ -1686,10 +1685,27 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "KEI.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 10,
+            "threshold": 0.02
+        },
+        "expected_return": 9.59,
+        "sharpe_ratio": 0.135,
+        "max_drawdown": 14.41,
+        "stability_score": 75.5,
+        "folds_passed": 1,
+        "composite_score": 0.5923,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "KPITTECH.NS": {
         "strategy": "VOLATILITY",
@@ -1703,27 +1719,27 @@
         "stability_score": 98.6,
         "folds_passed": 1,
         "composite_score": 0.672,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
-    "KEI.NS": {
+    "KOTAKBANK.NS": {
         "strategy": "STRETCH",
         "params": {
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 9.59,
-        "sharpe_ratio": 0.135,
-        "max_drawdown": 14.41,
-        "stability_score": 75.0,
+        "expected_return": 29.4,
+        "sharpe_ratio": 0.696,
+        "max_drawdown": 5.36,
+        "stability_score": 98.4,
         "folds_passed": 1,
-        "composite_score": 0.5923,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6682,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "KALYANKJIL.NS": {
         "strategy": "MACD",
@@ -1732,33 +1748,51 @@
             "slow": 21,
             "signal": 5
         },
-        "expected_return": 24.44,
-        "sharpe_ratio": 0.289,
+        "expected_return": 19.12,
+        "sharpe_ratio": 0.227,
         "max_drawdown": 7.71,
-        "stability_score": 94.7,
+        "stability_score": 88.8,
         "folds_passed": 1,
-        "composite_score": 0.6357,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6246,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
-    "KOTAKBANK.NS": {
+    "LTF.NS": {
         "strategy": "STRETCH",
         "params": {
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 36.14,
-        "sharpe_ratio": 0.783,
-        "max_drawdown": 5.36,
-        "stability_score": 97.6,
+        "expected_return": 58.38,
+        "sharpe_ratio": 1.765,
+        "max_drawdown": 1.25,
+        "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6826,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7733,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "LTM.NS": {
+        "strategy": "MACD",
+        "params": {
+            "fast": 12,
+            "slow": 26,
+            "signal": 9
+        },
+        "expected_return": 11.7,
+        "sharpe_ratio": 0.096,
+        "max_drawdown": 15.27,
+        "stability_score": 73.7,
+        "folds_passed": 1,
+        "composite_score": 0.5918,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "LICHSGFIN.NS": {
         "strategy": "NONE",
@@ -1769,45 +1803,10 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "LTF.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 10,
-            "threshold": 0.03
-        },
-        "expected_return": 54.93,
-        "sharpe_ratio": 2.569,
-        "max_drawdown": 0.0,
-        "stability_score": 100.0,
-        "folds_passed": 1,
-        "composite_score": 0.8108,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "LTM.NS": {
-        "strategy": "MACD",
-        "params": {
-            "fast": 12,
-            "slow": 26,
-            "signal": 9
-        },
-        "expected_return": 10.05,
-        "sharpe_ratio": 0.092,
-        "max_drawdown": 15.42,
-        "stability_score": 74.7,
-        "folds_passed": 1,
-        "composite_score": 0.5888,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "LT.NS": {
         "strategy": "STRETCH",
@@ -1821,10 +1820,10 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.6627,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "LAURUSLABS.NS": {
         "strategy": "STRETCH",
@@ -1838,10 +1837,10 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.8325,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "LUPIN.NS": {
         "strategy": "STRETCH",
@@ -1855,10 +1854,10 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.7308,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "LODHA.NS": {
         "strategy": "STRETCH",
@@ -1869,13 +1868,13 @@
         "expected_return": 33.19,
         "sharpe_ratio": 0.565,
         "max_drawdown": 11.05,
-        "stability_score": 99.0,
+        "stability_score": 99.1,
         "folds_passed": 1,
         "composite_score": 0.656,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MRF.NS": {
         "strategy": "NONE",
@@ -1886,10 +1885,10 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "M&MFIN.NS": {
         "strategy": "STRETCH",
@@ -1897,16 +1896,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 43.77,
-        "sharpe_ratio": 1.075,
+        "expected_return": 41.6,
+        "sharpe_ratio": 1.024,
         "max_drawdown": 2.47,
-        "stability_score": 100.0,
+        "stability_score": 99.9,
         "folds_passed": 1,
-        "composite_score": 0.7145,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7087,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MANKIND.NS": {
         "strategy": "NONE",
@@ -1918,9 +1917,9 @@
         "folds_passed": 0,
         "composite_score": -999,
         "data_start": "2023-05-09",
-        "data_end": "2026-12-04",
-        "data_rows": 884,
-        "optimized_on": "2026-12-05"
+        "data_end": "2026-12-11",
+        "data_rows": 889,
+        "optimized_on": "2026-12-12"
     },
     "M&M.NS": {
         "strategy": "STRETCH",
@@ -1934,10 +1933,10 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.7121,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MARICO.NS": {
         "strategy": "NONE",
@@ -1948,28 +1947,10 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "MARUTI.NS": {
-        "strategy": "MACD",
-        "params": {
-            "fast": 19,
-            "slow": 39,
-            "signal": 9
-        },
-        "expected_return": 34.18,
-        "sharpe_ratio": 0.576,
-        "max_drawdown": 2.92,
-        "stability_score": 100.0,
-        "folds_passed": 1,
-        "composite_score": 0.6742,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MFSL.NS": {
         "strategy": "STRETCH",
@@ -1977,16 +1958,34 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 11.24,
-        "sharpe_ratio": 1.136,
+        "expected_return": 15.41,
+        "sharpe_ratio": 1.228,
         "max_drawdown": 0.67,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6723,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6832,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "MARUTI.NS": {
+        "strategy": "MACD",
+        "params": {
+            "fast": 19,
+            "slow": 39,
+            "signal": 14
+        },
+        "expected_return": 31.06,
+        "sharpe_ratio": 0.553,
+        "max_drawdown": 3.36,
+        "stability_score": 99.0,
+        "folds_passed": 1,
+        "composite_score": 0.6675,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "MAXHEALTH.NS": {
         "strategy": "STRETCH",
@@ -1994,16 +1993,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 16.51,
-        "sharpe_ratio": 0.201,
+        "expected_return": 13.47,
+        "sharpe_ratio": 0.218,
         "max_drawdown": 12.59,
-        "stability_score": 85.8,
+        "stability_score": 84.3,
         "folds_passed": 1,
-        "composite_score": 0.6096,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.606,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MAZDOCK.NS": {
         "strategy": "STRETCH",
@@ -2011,84 +2010,79 @@
             "window": 20,
             "threshold": 0.07
         },
-        "expected_return": 36.65,
-        "sharpe_ratio": 0.634,
+        "expected_return": 43.96,
+        "sharpe_ratio": 0.681,
         "max_drawdown": 10.27,
-        "stability_score": 91.3,
+        "stability_score": 88.9,
         "folds_passed": 1,
-        "composite_score": 0.6661,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6794,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MPHASIS.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 10,
-            "threshold": 0.02
-        },
-        "expected_return": 4.67,
-        "sharpe_ratio": 0.062,
-        "max_drawdown": 15.63,
-        "stability_score": 65.3,
-        "folds_passed": 1,
-        "composite_score": 0.5788,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "strategy": "NONE",
+        "params": {},
+        "expected_return": 0,
+        "sharpe_ratio": 0,
+        "max_drawdown": 100,
+        "stability_score": 0,
+        "folds_passed": 0,
+        "composite_score": -999,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MOTILALOFS.NS": {
         "strategy": "STRETCH",
         "params": {
             "window": 10,
-            "threshold": 0.03
+            "threshold": 0.05
         },
-        "expected_return": 47.62,
-        "sharpe_ratio": 0.666,
+        "expected_return": 37.73,
+        "sharpe_ratio": 0.687,
         "max_drawdown": 11.48,
-        "stability_score": 99.6,
+        "stability_score": 99.5,
         "folds_passed": 1,
-        "composite_score": 0.6818,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.668,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MCX.NS": {
-        "strategy": "NR7_SQUEEZE",
+        "strategy": "OBV_MOMENTUM",
         "params": {
-            "lookback": 4,
-            "breakout_window": 2
+            "ema_period": 30
         },
-        "expected_return": 61.32,
-        "sharpe_ratio": 0.455,
-        "max_drawdown": 10.75,
-        "stability_score": 96.9,
+        "expected_return": 69.45,
+        "sharpe_ratio": 0.263,
+        "max_drawdown": 8.71,
+        "stability_score": 74.1,
         "folds_passed": 1,
-        "composite_score": 0.6932,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6999,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MUTHOOTFIN.NS": {
-        "strategy": "STRETCH",
+        "strategy": "BREAKOUT",
         "params": {
-            "window": 10,
-            "threshold": 0.02
+            "window": 10
         },
-        "expected_return": 25.07,
-        "sharpe_ratio": 0.537,
-        "max_drawdown": 10.71,
-        "stability_score": 92.1,
+        "expected_return": 36.54,
+        "sharpe_ratio": 0.267,
+        "max_drawdown": 12.96,
+        "stability_score": 72.1,
         "folds_passed": 1,
-        "composite_score": 0.643,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6422,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "NHPC.NS": {
         "strategy": "STRETCH",
@@ -2096,16 +2090,16 @@
             "window": 20,
             "threshold": 0.03
         },
-        "expected_return": 28.41,
-        "sharpe_ratio": 1.473,
+        "expected_return": 34.75,
+        "sharpe_ratio": 2.068,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7163,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7555,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "NMDC.NS": {
         "strategy": "STRETCH",
@@ -2113,32 +2107,34 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 64.51,
+        "expected_return": 61.77,
         "sharpe_ratio": 2.253,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.8094,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.8053,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "NTPC.NS": {
-        "strategy": "OBV_MOMENTUM",
+        "strategy": "MACD",
         "params": {
-            "ema_period": 50
+            "fast": 12,
+            "slow": 26,
+            "signal": 9
         },
-        "expected_return": -2.28,
-        "sharpe_ratio": -0.083,
-        "max_drawdown": 7.5,
-        "stability_score": 65.2,
+        "expected_return": -2.99,
+        "sharpe_ratio": -0.129,
+        "max_drawdown": 7.07,
+        "stability_score": 65.5,
         "folds_passed": 1,
-        "composite_score": 0.5774,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5749,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "NATIONALUM.NS": {
         "strategy": "STRETCH",
@@ -2149,13 +2145,13 @@
         "expected_return": 27.52,
         "sharpe_ratio": 0.53,
         "max_drawdown": 12.19,
-        "stability_score": 83.0,
+        "stability_score": 81.3,
         "folds_passed": 1,
         "composite_score": 0.6434,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "NESTLEIND.NS": {
         "strategy": "STRETCH",
@@ -2163,16 +2159,16 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 23.3,
+        "expected_return": 20.72,
         "sharpe_ratio": 1.666,
         "max_drawdown": 0.17,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7179,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.714,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ONGC.NS": {
         "strategy": "STRETCH",
@@ -2180,34 +2176,34 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 16.77,
+        "expected_return": 16.68,
         "sharpe_ratio": 0.66,
         "max_drawdown": 3.02,
-        "stability_score": 98.8,
+        "stability_score": 98.6,
         "folds_passed": 1,
-        "composite_score": 0.6521,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.652,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "OBEROIRLTY.NS": {
-        "strategy": "MACD",
+        "strategy": "RSI",
         "params": {
-            "fast": 19,
-            "slow": 39,
-            "signal": 14
+            "window": 14,
+            "buy": 35,
+            "sell": 70
         },
-        "expected_return": 15.03,
-        "sharpe_ratio": 0.237,
-        "max_drawdown": 7.06,
-        "stability_score": 84.7,
+        "expected_return": 0.68,
+        "sharpe_ratio": 0.026,
+        "max_drawdown": 22.86,
+        "stability_score": 57.1,
         "folds_passed": 1,
-        "composite_score": 0.6203,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5566,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "OIL.NS": {
         "strategy": "NONE",
@@ -2218,10 +2214,10 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "PAYTM.NS": {
         "strategy": "MACD",
@@ -2230,52 +2226,50 @@
             "slow": 39,
             "signal": 14
         },
-        "expected_return": 29.35,
-        "sharpe_ratio": 0.346,
-        "max_drawdown": 10.79,
-        "stability_score": 89.0,
+        "expected_return": 26.02,
+        "sharpe_ratio": 0.282,
+        "max_drawdown": 11.06,
+        "stability_score": 88.6,
         "folds_passed": 1,
-        "composite_score": 0.6397,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.631,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "OFSS.NS": {
-        "strategy": "RSI",
-        "params": {
-            "window": 10,
-            "buy": 35,
-            "sell": 65
-        },
-        "expected_return": 1.36,
-        "sharpe_ratio": 0.071,
-        "max_drawdown": 20.8,
-        "stability_score": 60.7,
-        "folds_passed": 1,
-        "composite_score": 0.564,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "POLICYBZR.NS": {
-        "strategy": "RSI",
+        "strategy": "STRETCH",
         "params": {
-            "window": 10,
-            "buy": 35,
-            "sell": 65
+            "window": 20,
+            "threshold": 0.03
         },
-        "expected_return": 14.8,
-        "sharpe_ratio": 0.234,
-        "max_drawdown": 21.83,
-        "stability_score": 73.1,
+        "expected_return": 13.24,
+        "sharpe_ratio": 0.291,
+        "max_drawdown": 10.81,
+        "stability_score": 93.0,
         "folds_passed": 1,
-        "composite_score": 0.5902,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6128,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "OFSS.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 20,
+            "threshold": 0.03
+        },
+        "expected_return": 9.71,
+        "sharpe_ratio": 0.396,
+        "max_drawdown": 10.32,
+        "stability_score": 83.6,
+        "folds_passed": 1,
+        "composite_score": 0.6137,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "PIIND.NS": {
         "strategy": "MACD",
@@ -2284,49 +2278,51 @@
             "slow": 39,
             "signal": 14
         },
-        "expected_return": 2.92,
-        "sharpe_ratio": 0.039,
-        "max_drawdown": 11.13,
-        "stability_score": 61.1,
+        "expected_return": 5.8,
+        "sharpe_ratio": 0.097,
+        "max_drawdown": 9.17,
+        "stability_score": 75.2,
         "folds_passed": 1,
-        "composite_score": 0.5841,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5952,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "PAGEIND.NS": {
         "strategy": "STRETCH",
         "params": {
             "window": 10,
-            "threshold": 0.02
+            "threshold": 0.03
         },
-        "expected_return": -1.39,
-        "sharpe_ratio": -0.062,
-        "max_drawdown": 10.52,
-        "stability_score": 64.7,
+        "expected_return": -0.45,
+        "sharpe_ratio": -0.083,
+        "max_drawdown": 10.32,
+        "stability_score": 69.4,
         "folds_passed": 1,
-        "composite_score": 0.5738,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5745,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "PATANJALI.NS": {
-        "strategy": "OBV_MOMENTUM",
+        "strategy": "RSI",
         "params": {
-            "ema_period": 30
+            "window": 10,
+            "buy": 35,
+            "sell": 65
         },
-        "expected_return": 9.64,
-        "sharpe_ratio": 0.217,
-        "max_drawdown": 5.44,
-        "stability_score": 91.8,
+        "expected_return": 6.33,
+        "sharpe_ratio": 0.314,
+        "max_drawdown": 10.41,
+        "stability_score": 62.7,
         "folds_passed": 1,
-        "composite_score": 0.6144,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6044,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "PERSISTENT.NS": {
         "strategy": "STRETCH",
@@ -2334,33 +2330,16 @@
             "window": 20,
             "threshold": 0.03
         },
-        "expected_return": 12.43,
-        "sharpe_ratio": 0.188,
+        "expected_return": 16.95,
+        "sharpe_ratio": 0.247,
         "max_drawdown": 11.76,
-        "stability_score": 57.5,
+        "stability_score": 61.6,
         "folds_passed": 1,
-        "composite_score": 0.6045,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6142,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "PIDILITIND.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 10,
-            "threshold": 0.02
-        },
-        "expected_return": 17.39,
-        "sharpe_ratio": 1.212,
-        "max_drawdown": 0.31,
-        "stability_score": 100.0,
-        "folds_passed": 1,
-        "composite_score": 0.6861,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "PHOENIXLTD.NS": {
         "strategy": "STRETCH",
@@ -2374,10 +2353,61 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.7849,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "PIDILITIND.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 10,
+            "threshold": 0.02
+        },
+        "expected_return": 16.66,
+        "sharpe_ratio": 1.212,
+        "max_drawdown": 0.31,
+        "stability_score": 100.0,
+        "folds_passed": 1,
+        "composite_score": 0.685,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
+    },
+    "PFC.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 10,
+            "threshold": 0.02
+        },
+        "expected_return": 9.74,
+        "sharpe_ratio": 0.121,
+        "max_drawdown": 10.66,
+        "stability_score": 97.3,
+        "folds_passed": 1,
+        "composite_score": 0.5993,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
+    },
+    "POLYCAB.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 10,
+            "threshold": 0.02
+        },
+        "expected_return": 36.91,
+        "sharpe_ratio": 0.552,
+        "max_drawdown": 12.23,
+        "stability_score": 97.1,
+        "folds_passed": 1,
+        "composite_score": 0.6585,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "PREMIERENE.NS": {
         "strategy": "NONE",
@@ -2389,43 +2419,9 @@
         "folds_passed": 0,
         "composite_score": -999,
         "data_start": "2024-09-03",
-        "data_end": "2026-12-04",
-        "data_rows": 559,
-        "optimized_on": "2026-12-05"
-    },
-    "POLYCAB.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 10,
-            "threshold": 0.02
-        },
-        "expected_return": 34.45,
-        "sharpe_ratio": 0.456,
-        "max_drawdown": 15.04,
-        "stability_score": 95.0,
-        "folds_passed": 1,
-        "composite_score": 0.6444,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "PFC.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 10,
-            "threshold": 0.02
-        },
-        "expected_return": 15.71,
-        "sharpe_ratio": 0.369,
-        "max_drawdown": 10.66,
-        "stability_score": 99.1,
-        "folds_passed": 1,
-        "composite_score": 0.6207,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "data_end": "2026-12-11",
+        "data_rows": 564,
+        "optimized_on": "2026-12-12"
     },
     "POWERGRID.NS": {
         "strategy": "STRETCH",
@@ -2433,63 +2429,67 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 1.68,
+        "expected_return": 0.57,
         "sharpe_ratio": -0.029,
         "max_drawdown": 10.76,
-        "stability_score": 62.4,
+        "stability_score": 61.5,
         "folds_passed": 1,
-        "composite_score": 0.5795,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5779,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "RECLTD.NS": {
+        "strategy": "RSI",
+        "params": {
+            "window": 10,
+            "buy": 35,
+            "sell": 65
+        },
+        "expected_return": -3.29,
+        "sharpe_ratio": -0.036,
+        "max_drawdown": 22.23,
+        "stability_score": 56.9,
+        "folds_passed": 1,
+        "composite_score": 0.5488,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "PRESTIGE.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 30
         },
-        "expected_return": 41.52,
-        "sharpe_ratio": 0.368,
+        "expected_return": 38.41,
+        "sharpe_ratio": 0.359,
         "max_drawdown": 3.49,
-        "stability_score": 77.9,
+        "stability_score": 77.1,
         "folds_passed": 1,
-        "composite_score": 0.6737,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6686,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "PNB.NS": {
-        "strategy": "NR7_SQUEEZE",
+        "strategy": "STRETCH",
         "params": {
-            "lookback": 4,
-            "breakout_window": 2
+            "window": 10,
+            "threshold": 0.02
         },
-        "expected_return": 11.56,
-        "sharpe_ratio": 0.256,
-        "max_drawdown": 4.05,
-        "stability_score": 87.7,
+        "expected_return": 8.14,
+        "sharpe_ratio": 0.293,
+        "max_drawdown": 5.83,
+        "stability_score": 70.2,
         "folds_passed": 1,
-        "composite_score": 0.6221,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6152,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "RECLTD.NS": {
-        "strategy": "NONE",
-        "params": {},
-        "expected_return": 0,
-        "sharpe_ratio": 0,
-        "max_drawdown": 100,
-        "stability_score": 0,
-        "folds_passed": 0,
-        "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "RADICO.NS": {
         "strategy": "STRETCH",
@@ -2497,50 +2497,68 @@
             "window": 10,
             "threshold": 0.03
         },
-        "expected_return": 31.13,
+        "expected_return": 31.03,
         "sharpe_ratio": 0.408,
         "max_drawdown": 12.02,
-        "stability_score": 96.3,
+        "stability_score": 96.8,
         "folds_passed": 1,
-        "composite_score": 0.643,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6429,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SBICARD.NS": {
         "strategy": "BREAKOUT",
         "params": {
             "window": 10
         },
-        "expected_return": 19.89,
-        "sharpe_ratio": 0.484,
-        "max_drawdown": 2.46,
-        "stability_score": 96.5,
+        "expected_return": 13.32,
+        "sharpe_ratio": 0.299,
+        "max_drawdown": 4.78,
+        "stability_score": 87.3,
         "folds_passed": 1,
-        "composite_score": 0.6491,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6254,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "RVNL.NS": {
-        "strategy": "RSI",
+        "strategy": "RSI_DIVERGENCE",
         "params": {
-            "window": 10,
-            "buy": 30,
-            "sell": 70
+            "rsi_period": 14,
+            "oversold": 30,
+            "overbought": 70
         },
-        "expected_return": 53.71,
-        "sharpe_ratio": 0.604,
-        "max_drawdown": 10.66,
-        "stability_score": 93.0,
+        "expected_return": 48.23,
+        "sharpe_ratio": 0.44,
+        "max_drawdown": 12.97,
+        "stability_score": 97.6,
         "folds_passed": 1,
-        "composite_score": 0.6895,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6684,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "RELIANCE.NS": {
+        "strategy": "RSI_DIVERGENCE",
+        "params": {
+            "rsi_period": 10,
+            "oversold": 25,
+            "overbought": 75
+        },
+        "expected_return": 19.9,
+        "sharpe_ratio": 0.6,
+        "max_drawdown": 5.01,
+        "stability_score": 93.4,
+        "folds_passed": 1,
+        "composite_score": 0.6498,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "SBILIFE.NS": {
         "strategy": "STRETCH",
@@ -2554,10 +2572,10 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.827,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SRF.NS": {
         "strategy": "MACD",
@@ -2566,33 +2584,33 @@
             "slow": 26,
             "signal": 9
         },
-        "expected_return": 14.52,
-        "sharpe_ratio": 0.223,
+        "expected_return": 14.87,
+        "sharpe_ratio": 0.227,
         "max_drawdown": 5.78,
-        "stability_score": 62.8,
+        "stability_score": 64.1,
         "folds_passed": 1,
-        "composite_score": 0.6214,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6221,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SHREECEM.NS": {
         "strategy": "STRETCH",
         "params": {
-            "window": 20,
-            "threshold": 0.02
+            "window": 10,
+            "threshold": 0.03
         },
-        "expected_return": 2.13,
-        "sharpe_ratio": -0.021,
-        "max_drawdown": 10.84,
-        "stability_score": 80.6,
+        "expected_return": 6.15,
+        "sharpe_ratio": 0.211,
+        "max_drawdown": 10.86,
+        "stability_score": 93.3,
         "folds_passed": 1,
-        "composite_score": 0.5805,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5981,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "MOTHERSON.NS": {
         "strategy": "VOLATILITY",
@@ -2603,62 +2621,64 @@
         "expected_return": 44.82,
         "sharpe_ratio": 0.508,
         "max_drawdown": 11.4,
-        "stability_score": 91.9,
+        "stability_score": 90.8,
         "folds_passed": 1,
         "composite_score": 0.6698,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SHRIRAMFIN.NS": {
-        "strategy": "STRETCH",
+        "strategy": "NR7_SQUEEZE",
         "params": {
-            "window": 10,
-            "threshold": 0.02
+            "lookback": 4,
+            "breakout_window": 2
         },
-        "expected_return": 18.91,
-        "sharpe_ratio": 0.313,
-        "max_drawdown": 11.19,
-        "stability_score": 93.1,
+        "expected_return": 28.52,
+        "sharpe_ratio": 0.252,
+        "max_drawdown": 7.69,
+        "stability_score": 77.7,
         "folds_passed": 1,
-        "composite_score": 0.6216,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.64,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SIEMENS.NS": {
-        "strategy": "BREAKOUT",
+        "strategy": "RSI_DIVERGENCE",
         "params": {
-            "window": 10
+            "rsi_period": 10,
+            "oversold": 25,
+            "overbought": 75
         },
-        "expected_return": 4.92,
-        "sharpe_ratio": -0.016,
-        "max_drawdown": 6.94,
-        "stability_score": 79.7,
+        "expected_return": 21.42,
+        "sharpe_ratio": 0.473,
+        "max_drawdown": 9.81,
+        "stability_score": 99.2,
         "folds_passed": 1,
-        "composite_score": 0.5927,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6362,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SOLARINDS.NS": {
-        "strategy": "BREAKOUT",
+        "strategy": "OBV_MOMENTUM",
         "params": {
-            "window": 10
+            "ema_period": 30
         },
-        "expected_return": 35.54,
-        "sharpe_ratio": 0.299,
-        "max_drawdown": 15.87,
-        "stability_score": 81.1,
+        "expected_return": 35.22,
+        "sharpe_ratio": 0.19,
+        "max_drawdown": 12.06,
+        "stability_score": 75.7,
         "folds_passed": 1,
-        "composite_score": 0.6365,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6382,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SBIN.NS": {
         "strategy": "STRETCH",
@@ -2666,16 +2686,16 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 20.0,
+        "expected_return": 21.43,
         "sharpe_ratio": 1.509,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7055,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7076,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SAIL.NS": {
         "strategy": "STRETCH",
@@ -2683,16 +2703,33 @@
             "window": 20,
             "threshold": 0.03
         },
-        "expected_return": 73.13,
+        "expected_return": 68.77,
         "sharpe_ratio": 2.92,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.8557,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.8491,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "SWIGGY.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 10,
+            "threshold": 0.02
+        },
+        "expected_return": 39.96,
+        "sharpe_ratio": 0.558,
+        "max_drawdown": 2.17,
+        "stability_score": 97.8,
+        "folds_passed": 1,
+        "composite_score": 0.6835,
+        "data_start": "2024-11-13",
+        "data_end": "2026-12-11",
+        "data_rows": 514,
+        "optimized_on": "2026-12-12"
     },
     "SUNPHARMA.NS": {
         "strategy": "STRETCH",
@@ -2703,30 +2740,13 @@
         "expected_return": 5.73,
         "sharpe_ratio": 0.153,
         "max_drawdown": 2.55,
-        "stability_score": 71.5,
+        "stability_score": 72.2,
         "folds_passed": 1,
         "composite_score": 0.6111,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "SWIGGY.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 10,
-            "threshold": 0.02
-        },
-        "expected_return": 4.18,
-        "sharpe_ratio": 0.031,
-        "max_drawdown": 12.6,
-        "stability_score": 61.0,
-        "folds_passed": 1,
-        "composite_score": 0.5826,
-        "data_start": "2024-11-13",
-        "data_end": "2026-12-04",
-        "data_rows": 509,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SUPREMEIND.NS": {
         "strategy": "BREAKOUT",
@@ -2736,13 +2756,13 @@
         "expected_return": 3.73,
         "sharpe_ratio": 0.063,
         "max_drawdown": 12.07,
-        "stability_score": 77.5,
+        "stability_score": 73.7,
         "folds_passed": 1,
         "composite_score": 0.5846,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "SUZLON.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -2751,51 +2771,32 @@
             "oversold": 25,
             "overbought": 75
         },
-        "expected_return": 32.38,
-        "sharpe_ratio": 0.626,
-        "max_drawdown": 10.71,
-        "stability_score": 91.7,
+        "expected_return": 25.72,
+        "sharpe_ratio": 0.325,
+        "max_drawdown": 15.44,
+        "stability_score": 85.4,
         "folds_passed": 1,
-        "composite_score": 0.6585,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6239,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TVSMOTOR.NS": {
-        "strategy": "MACD",
+        "strategy": "OBV_MOMENTUM",
         "params": {
-            "fast": 12,
-            "slow": 26,
-            "signal": 9
+            "ema_period": 50
         },
-        "expected_return": 33.42,
-        "sharpe_ratio": 0.349,
-        "max_drawdown": 8.7,
-        "stability_score": 94.6,
+        "expected_return": 33.59,
+        "sharpe_ratio": 0.487,
+        "max_drawdown": 8.56,
+        "stability_score": 78.0,
         "folds_passed": 1,
-        "composite_score": 0.6502,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6576,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "TATACOMM.NS": {
-        "strategy": "NR7_SQUEEZE",
-        "params": {
-            "lookback": 4,
-            "breakout_window": 2
-        },
-        "expected_return": 7.58,
-        "sharpe_ratio": 0.201,
-        "max_drawdown": 3.2,
-        "stability_score": 99.4,
-        "folds_passed": 1,
-        "composite_score": 0.615,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TCS.NS": {
         "strategy": "NONE",
@@ -2806,44 +2807,94 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TATACONSUM.NS": {
-        "strategy": "ATR_BREAKOUT",
+        "strategy": "MACD",
         "params": {
-            "lookback": 15,
-            "atr_period": 10,
-            "atr_multiplier": 2.5
+            "fast": 19,
+            "slow": 39,
+            "signal": 14
         },
-        "expected_return": 20.64,
-        "sharpe_ratio": 0.518,
-        "max_drawdown": 3.49,
-        "stability_score": 95.7,
+        "expected_return": 23.2,
+        "sharpe_ratio": 0.582,
+        "max_drawdown": 2.86,
+        "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6499,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6582,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "TATACOMM.NS": {
+        "strategy": "NR7_SQUEEZE",
+        "params": {
+            "lookback": 4,
+            "breakout_window": 2
+        },
+        "expected_return": 7.58,
+        "sharpe_ratio": 0.201,
+        "max_drawdown": 3.2,
+        "stability_score": 99.0,
+        "folds_passed": 1,
+        "composite_score": 0.615,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "TATAELXSI.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
-            "ema_period": 50
+            "ema_period": 30
         },
-        "expected_return": 11.2,
-        "sharpe_ratio": 0.299,
-        "max_drawdown": 3.16,
-        "stability_score": 81.8,
+        "expected_return": 4.03,
+        "sharpe_ratio": 0.07,
+        "max_drawdown": 7.25,
+        "stability_score": 80.7,
         "folds_passed": 1,
-        "composite_score": 0.6254,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5951,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "TMPV.NS": {
+        "strategy": "OBV_MOMENTUM",
+        "params": {
+            "ema_period": 20
+        },
+        "expected_return": -0.04,
+        "sharpe_ratio": -0.056,
+        "max_drawdown": 5.36,
+        "stability_score": 57.1,
+        "folds_passed": 1,
+        "composite_score": 0.5864,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
+    },
+    "TATAPOWER.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 20,
+            "threshold": 0.02
+        },
+        "expected_return": 13.68,
+        "sharpe_ratio": 0.823,
+        "max_drawdown": 2.83,
+        "stability_score": 100.0,
+        "folds_passed": 1,
+        "composite_score": 0.656,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "TATAINVEST.NS": {
         "strategy": "BREAKOUT",
@@ -2853,64 +2904,29 @@
         "expected_return": 32.41,
         "sharpe_ratio": 0.427,
         "max_drawdown": 3.68,
-        "stability_score": 84.3,
+        "stability_score": 83.5,
         "folds_passed": 1,
         "composite_score": 0.6626,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "TMPV.NS": {
-        "strategy": "NR7_SQUEEZE",
-        "params": {
-            "lookback": 4,
-            "breakout_window": 2
-        },
-        "expected_return": 1.92,
-        "sharpe_ratio": 0.046,
-        "max_drawdown": 6.46,
-        "stability_score": 60.1,
-        "folds_passed": 1,
-        "composite_score": 0.5923,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "TATAPOWER.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 20,
-            "threshold": 0.02
-        },
-        "expected_return": 17.39,
-        "sharpe_ratio": 0.823,
-        "max_drawdown": 2.83,
-        "stability_score": 100.0,
-        "folds_passed": 1,
-        "composite_score": 0.6616,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TATASTEEL.NS": {
-        "strategy": "STRETCH",
+        "strategy": "OBV_MOMENTUM",
         "params": {
-            "window": 10,
-            "threshold": 0.02
+            "ema_period": 50
         },
-        "expected_return": 12.52,
-        "sharpe_ratio": 0.823,
-        "max_drawdown": 1.06,
+        "expected_return": 31.96,
+        "sharpe_ratio": 0.692,
+        "max_drawdown": 1.5,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6578,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6795,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TECHM.NS": {
         "strategy": "NONE",
@@ -2921,10 +2937,10 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TORNTPHARM.NS": {
         "strategy": "STRETCH",
@@ -2932,16 +2948,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 16.72,
+        "expected_return": 17.84,
         "sharpe_ratio": 0.589,
         "max_drawdown": 3.19,
-        "stability_score": 91.6,
+        "stability_score": 91.7,
         "folds_passed": 1,
-        "composite_score": 0.6481,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6498,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TITAN.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -2950,16 +2966,16 @@
             "oversold": 30,
             "overbought": 70
         },
-        "expected_return": 27.68,
-        "sharpe_ratio": 3.469,
+        "expected_return": 27.37,
+        "sharpe_ratio": 3.823,
         "max_drawdown": 0.0,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.815,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.8322,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TRENT.NS": {
         "strategy": "STRETCH",
@@ -2967,16 +2983,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 8.78,
-        "sharpe_ratio": 0.141,
+        "expected_return": -1.29,
+        "sharpe_ratio": 0.056,
         "max_drawdown": 13.62,
-        "stability_score": 71.9,
+        "stability_score": 76.2,
         "folds_passed": 1,
-        "composite_score": 0.5929,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5736,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "UPL.NS": {
         "strategy": "STRETCH",
@@ -2990,24 +3006,27 @@
         "stability_score": 100.0,
         "folds_passed": 1,
         "composite_score": 0.7441,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TIINDIA.NS": {
-        "strategy": "NONE",
-        "params": {},
-        "expected_return": 0,
-        "sharpe_ratio": 0,
-        "max_drawdown": 100,
-        "stability_score": 0,
-        "folds_passed": 0,
-        "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "strategy": "STRETCH",
+        "params": {
+            "window": 20,
+            "threshold": 0.03
+        },
+        "expected_return": -8.76,
+        "sharpe_ratio": -0.261,
+        "max_drawdown": 12.04,
+        "stability_score": 59.7,
+        "folds_passed": 1,
+        "composite_score": 0.5497,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ULTRACEMCO.NS": {
         "strategy": "STRETCH",
@@ -3015,34 +3034,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 0.69,
-        "sharpe_ratio": 0.523,
+        "expected_return": 0.23,
+        "sharpe_ratio": 0.57,
         "max_drawdown": 1.19,
-        "stability_score": 95.2,
+        "stability_score": 94.9,
         "folds_passed": 1,
-        "composite_score": 0.6248,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6264,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "UNIONBANK.NS": {
-        "strategy": "RSI_DIVERGENCE",
-        "params": {
-            "rsi_period": 10,
-            "oversold": 25,
-            "overbought": 75
-        },
-        "expected_return": 38.3,
-        "sharpe_ratio": 0.489,
-        "max_drawdown": 10.87,
-        "stability_score": 98.4,
-        "folds_passed": 1,
-        "composite_score": 0.6601,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "UNITDSPR.NS": {
         "strategy": "NONE",
@@ -3053,28 +3054,45 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "UNIONBANK.NS": {
+        "strategy": "STRETCH",
+        "params": {
+            "window": 20,
+            "threshold": 0.03
+        },
+        "expected_return": 50.61,
+        "sharpe_ratio": 1.712,
+        "max_drawdown": 0.88,
+        "stability_score": 100.0,
+        "folds_passed": 1,
+        "composite_score": 0.7598,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "VBL.NS": {
-        "strategy": "RSI",
+        "strategy": "RSI_DIVERGENCE",
         "params": {
-            "window": 10,
-            "buy": 35,
-            "sell": 70
+            "rsi_period": 10,
+            "oversold": 25,
+            "overbought": 75
         },
-        "expected_return": 9.35,
-        "sharpe_ratio": 0.152,
-        "max_drawdown": 18.76,
-        "stability_score": 68.6,
+        "expected_return": 13.78,
+        "sharpe_ratio": 0.648,
+        "max_drawdown": 1.07,
+        "stability_score": 94.5,
         "folds_passed": 1,
-        "composite_score": 0.5841,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6509,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "VEDL.NS": {
         "strategy": "STRETCH",
@@ -3082,33 +3100,16 @@
             "window": 10,
             "threshold": 0.03
         },
-        "expected_return": 15.41,
-        "sharpe_ratio": 0.203,
+        "expected_return": 31.03,
+        "sharpe_ratio": 0.469,
         "max_drawdown": 15.06,
-        "stability_score": 85.9,
+        "stability_score": 88.7,
         "folds_passed": 1,
-        "composite_score": 0.6031,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6399,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "IDEA.NS": {
-        "strategy": "STRETCH",
-        "params": {
-            "window": 10,
-            "threshold": 0.02
-        },
-        "expected_return": 127.27,
-        "sharpe_ratio": 0.698,
-        "max_drawdown": 10.63,
-        "stability_score": 100.0,
-        "folds_passed": 1,
-        "composite_score": 0.7637,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "WAAREEENER.NS": {
         "strategy": "NONE",
@@ -3120,27 +3121,26 @@
         "folds_passed": 0,
         "composite_score": -999,
         "data_start": "2024-10-28",
-        "data_end": "2026-12-04",
-        "data_rows": 521,
-        "optimized_on": "2026-12-05"
+        "data_end": "2026-12-11",
+        "data_rows": 526,
+        "optimized_on": "2026-12-12"
     },
-    "VOLTAS.NS": {
-        "strategy": "RSI",
+    "IDEA.NS": {
+        "strategy": "STRETCH",
         "params": {
             "window": 10,
-            "buy": 35,
-            "sell": 70
+            "threshold": 0.02
         },
-        "expected_return": 27.2,
-        "sharpe_ratio": 0.515,
-        "max_drawdown": 11.06,
-        "stability_score": 98.3,
+        "expected_return": 136.28,
+        "sharpe_ratio": 0.721,
+        "max_drawdown": 10.63,
+        "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6444,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7648,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "WIPRO.NS": {
         "strategy": "NONE",
@@ -3151,10 +3151,27 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "VOLTAS.NS": {
+        "strategy": "VOLATILITY",
+        "params": {
+            "window": 10,
+            "num_std": 1.5
+        },
+        "expected_return": 17.63,
+        "sharpe_ratio": 0.261,
+        "max_drawdown": 14.02,
+        "stability_score": 74.4,
+        "folds_passed": 1,
+        "composite_score": 0.6115,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "YESBANK.NS": {
         "strategy": "ATR_BREAKOUT",
@@ -3166,13 +3183,13 @@
         "expected_return": 9.15,
         "sharpe_ratio": 0.152,
         "max_drawdown": 8.27,
-        "stability_score": 87.1,
+        "stability_score": 86.8,
         "folds_passed": 1,
         "composite_score": 0.6048,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ZYDUSLIFE.NS": {
         "strategy": "STRETCH",
@@ -3180,34 +3197,16 @@
             "window": 20,
             "threshold": 0.02
         },
-        "expected_return": 14.18,
+        "expected_return": 11.46,
         "sharpe_ratio": 0.742,
         "max_drawdown": 3.63,
-        "stability_score": 91.4,
+        "stability_score": 91.8,
         "folds_passed": 1,
-        "composite_score": 0.6511,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.647,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "ANGELONE.NS": {
-        "strategy": "MACD",
-        "params": {
-            "fast": 19,
-            "slow": 39,
-            "signal": 9
-        },
-        "expected_return": 13.33,
-        "sharpe_ratio": 0.15,
-        "max_drawdown": 16.09,
-        "stability_score": 59.2,
-        "folds_passed": 1,
-        "composite_score": 0.5953,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "CDSL.NS": {
         "strategy": "STRETCH",
@@ -3215,67 +3214,67 @@
             "window": 20,
             "threshold": 0.03
         },
-        "expected_return": 4.12,
+        "expected_return": 1.89,
         "sharpe_ratio": 0.088,
         "max_drawdown": 13.6,
-        "stability_score": 61.0,
+        "stability_score": 64.2,
         "folds_passed": 1,
-        "composite_score": 0.5834,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.58,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "ANGELONE.NS": {
+        "strategy": "MACD",
+        "params": {
+            "fast": 19,
+            "slow": 39,
+            "signal": 14
+        },
+        "expected_return": 20.63,
+        "sharpe_ratio": 0.255,
+        "max_drawdown": 15.12,
+        "stability_score": 73.7,
+        "folds_passed": 1,
+        "composite_score": 0.6135,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "KAYNES.NS": {
         "strategy": "OBV_MOMENTUM",
         "params": {
             "ema_period": 20
         },
-        "expected_return": 10.25,
-        "sharpe_ratio": 0.008,
+        "expected_return": 8.58,
+        "sharpe_ratio": -0.02,
         "max_drawdown": 15.67,
-        "stability_score": 64.9,
+        "stability_score": 59.7,
         "folds_passed": 1,
-        "composite_score": 0.5844,
+        "composite_score": 0.5805,
         "data_start": "2022-11-22",
-        "data_end": "2026-12-04",
-        "data_rows": 997,
-        "optimized_on": "2026-12-05"
+        "data_end": "2026-12-11",
+        "data_rows": 1002,
+        "optimized_on": "2026-12-12"
     },
     "CAMS.NS": {
         "strategy": "STRETCH",
         "params": {
             "window": 20,
-            "threshold": 0.02
+            "threshold": 0.03
         },
-        "expected_return": 13.47,
-        "sharpe_ratio": 0.216,
-        "max_drawdown": 11.94,
-        "stability_score": 80.5,
+        "expected_return": 25.38,
+        "sharpe_ratio": 1.227,
+        "max_drawdown": 0.42,
+        "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.6071,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6986,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "DATAPATTNS.NS": {
-        "strategy": "RSI",
-        "params": {
-            "window": 10,
-            "buy": 35,
-            "sell": 70
-        },
-        "expected_return": 26.56,
-        "sharpe_ratio": 0.333,
-        "max_drawdown": 11.88,
-        "stability_score": 84.1,
-        "folds_passed": 1,
-        "composite_score": 0.6327,
-        "data_start": "2021-12-24",
-        "data_end": "2026-12-04",
-        "data_rows": 1222,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "OLECTRA.NS": {
         "strategy": "NR7_SQUEEZE",
@@ -3286,13 +3285,29 @@
         "expected_return": 11.65,
         "sharpe_ratio": 0.281,
         "max_drawdown": 7.47,
-        "stability_score": 97.1,
+        "stability_score": 98.4,
         "folds_passed": 1,
         "composite_score": 0.6166,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "DATAPATTNS.NS": {
+        "strategy": "BREAKOUT",
+        "params": {
+            "window": 10
+        },
+        "expected_return": 11.65,
+        "sharpe_ratio": 0.187,
+        "max_drawdown": 13.13,
+        "stability_score": 62.8,
+        "folds_passed": 1,
+        "composite_score": 0.6006,
+        "data_start": "2021-12-24",
+        "data_end": "2026-12-11",
+        "data_rows": 1227,
+        "optimized_on": "2026-12-12"
     },
     "APARINDS.NS": {
         "strategy": "ATR_BREAKOUT",
@@ -3301,16 +3316,16 @@
             "atr_period": 10,
             "atr_multiplier": 2.5
         },
-        "expected_return": 32.61,
-        "sharpe_ratio": 0.316,
-        "max_drawdown": 10.95,
-        "stability_score": 83.0,
+        "expected_return": 24.97,
+        "sharpe_ratio": 0.263,
+        "max_drawdown": 14.67,
+        "stability_score": 81.5,
         "folds_passed": 1,
-        "composite_score": 0.6428,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6212,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "TATACHEM.NS": {
         "strategy": "STRETCH",
@@ -3321,13 +3336,30 @@
         "expected_return": 0.58,
         "sharpe_ratio": -0.0,
         "max_drawdown": 10.75,
-        "stability_score": 78.1,
+        "stability_score": 75.4,
         "folds_passed": 1,
         "composite_score": 0.5794,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
+    },
+    "POONAWALLA.NS": {
+        "strategy": "NR7_SQUEEZE",
+        "params": {
+            "lookback": 4,
+            "breakout_window": 2
+        },
+        "expected_return": 45.6,
+        "sharpe_ratio": 0.443,
+        "max_drawdown": 9.41,
+        "stability_score": 96.8,
+        "folds_passed": 1,
+        "composite_score": 0.6717,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
+        "data_rows": 1236,
+        "optimized_on": "2026-12-12"
     },
     "ACE.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -3339,48 +3371,31 @@
         "expected_return": -4.87,
         "sharpe_ratio": -0.059,
         "max_drawdown": 12.73,
-        "stability_score": 62.8,
+        "stability_score": 63.8,
         "folds_passed": 1,
         "composite_score": 0.5643,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1236,
-        "optimized_on": "2026-12-05"
-    },
-    "POONAWALLA.NS": {
-        "strategy": "NR7_SQUEEZE",
-        "params": {
-            "lookback": 4,
-            "breakout_window": 2
-        },
-        "expected_return": 46.57,
-        "sharpe_ratio": 0.478,
-        "max_drawdown": 8.8,
-        "stability_score": 98.9,
-        "folds_passed": 1,
-        "composite_score": 0.6762,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
-        "data_rows": 1236,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "NIFTYBEES.NS": {
-        "strategy": "RSI_DIVERGENCE",
+        "strategy": "ATR_BREAKOUT",
         "params": {
-            "rsi_period": 10,
-            "oversold": 25,
-            "overbought": 75
+            "lookback": 15,
+            "atr_period": 10,
+            "atr_multiplier": 2.5
         },
-        "expected_return": 11.92,
-        "sharpe_ratio": 0.497,
-        "max_drawdown": 0.7,
-        "stability_score": 99.2,
+        "expected_return": 5.14,
+        "sharpe_ratio": 0.108,
+        "max_drawdown": 2.05,
+        "stability_score": 85.5,
         "folds_passed": 1,
-        "composite_score": 0.6413,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.609,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "BANKBEES.NS": {
         "strategy": "MACD",
@@ -3389,16 +3404,16 @@
             "slow": 39,
             "signal": 9
         },
-        "expected_return": 12.2,
-        "sharpe_ratio": 0.3,
-        "max_drawdown": 2.91,
-        "stability_score": 88.4,
+        "expected_return": 12.21,
+        "sharpe_ratio": 0.288,
+        "max_drawdown": 2.46,
+        "stability_score": 95.9,
         "folds_passed": 1,
-        "composite_score": 0.6275,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6278,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "CPSEETF.NS": {
         "strategy": "STRETCH",
@@ -3406,16 +3421,16 @@
             "window": 10,
             "threshold": 0.02
         },
-        "expected_return": 24.8,
+        "expected_return": 25.22,
         "sharpe_ratio": 1.364,
         "max_drawdown": 0.85,
         "stability_score": 100.0,
         "folds_passed": 1,
-        "composite_score": 0.7037,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.7043,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "ITBEES.NS": {
         "strategy": "RSI_DIVERGENCE",
@@ -3424,16 +3439,16 @@
             "oversold": 25,
             "overbought": 75
         },
-        "expected_return": 2.42,
-        "sharpe_ratio": 0.008,
-        "max_drawdown": 10.25,
+        "expected_return": 2.5,
+        "sharpe_ratio": 0.034,
+        "max_drawdown": 10.18,
         "stability_score": 63.4,
         "folds_passed": 1,
-        "composite_score": 0.5835,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.5851,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "LIQUIDBEES.NS": {
         "strategy": "NONE",
@@ -3444,10 +3459,10 @@
         "stability_score": 0,
         "folds_passed": 0,
         "composite_score": -999,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     },
     "GOLDBEES.NS": {
         "strategy": "NR7_SQUEEZE",
@@ -3455,15 +3470,15 @@
             "lookback": 4,
             "breakout_window": 2
         },
-        "expected_return": 34.98,
+        "expected_return": 35.82,
         "sharpe_ratio": 0.573,
         "max_drawdown": 2.1,
-        "stability_score": 99.7,
+        "stability_score": 99.6,
         "folds_passed": 1,
-        "composite_score": 0.6769,
-        "data_start": "2021-12-06",
-        "data_end": "2026-12-04",
+        "composite_score": 0.6782,
+        "data_start": "2021-12-13",
+        "data_end": "2026-12-11",
         "data_rows": 1235,
-        "optimized_on": "2026-12-05"
+        "optimized_on": "2026-12-12"
     }
 }
