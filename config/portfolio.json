@@ -1,6 +1,32 @@
 {
-    "cash": 128529.96870231628,
-    "holdings": {},
+    "cash": 2773.0686569213867,
+    "holdings": {
+        "IDEA.NS": {
+            "qty": 2287,
+            "entry_price": 11.239999771118164,
+            "entry_date": "2026-12-14"
+        },
+        "UNIONBANK.NS": {
+            "qty": 127,
+            "entry_price": 201.55999755859375,
+            "entry_date": "2026-12-14"
+        },
+        "ADANIPORTS.NS": {
+            "qty": 13,
+            "entry_price": 1854.800048828125,
+            "entry_date": "2026-12-14"
+        },
+        "ANGELONE.NS": {
+            "qty": 62,
+            "entry_price": 404.95001220703125,
+            "entry_date": "2026-12-14"
+        },
+        "HDFCLIFE.NS": {
+            "qty": 42,
+            "entry_price": 600.7999877929688,
+            "entry_date": "2026-12-14"
+        }
+    },
     "history": [
         {
             "timestamp": "2026-04-30 22:55:14",
@@ -2494,6 +2520,51 @@
             "price": 896.5999755859375,
             "strategy": "Paper-QuarterlyHarvest",
             "total": 5379.6
+        },
+        {
+            "timestamp": "2026-12-14 09:51:49",
+            "ticker": "IDEA.NS",
+            "side": "buy",
+            "qty": 2287,
+            "price": 11.239999771118164,
+            "strategy": "ATR Sized (ATR:0.4) [BALANCED]",
+            "total": 25705.88
+        },
+        {
+            "timestamp": "2026-12-14 09:51:49",
+            "ticker": "UNIONBANK.NS",
+            "side": "buy",
+            "qty": 127,
+            "price": 201.55999755859375,
+            "strategy": "ATR Sized (ATR:6.7) [BALANCED]",
+            "total": 25598.12
+        },
+        {
+            "timestamp": "2026-12-14 09:51:49",
+            "ticker": "ADANIPORTS.NS",
+            "side": "buy",
+            "qty": 13,
+            "price": 1854.800048828125,
+            "strategy": "ATR Sized (ATR:41.4) [BALANCED]",
+            "total": 24112.4
+        },
+        {
+            "timestamp": "2026-12-14 09:51:49",
+            "ticker": "ANGELONE.NS",
+            "side": "buy",
+            "qty": 62,
+            "price": 404.95001220703125,
+            "strategy": "ATR Sized (ATR:15.4) [BALANCED]",
+            "total": 25106.9
+        },
+        {
+            "timestamp": "2026-12-14 09:51:49",
+            "ticker": "HDFCLIFE.NS",
+            "side": "buy",
+            "qty": 42,
+            "price": 600.7999877929688,
+            "strategy": "ATR Sized (ATR:15.5) [BALANCED]",
+            "total": 25233.6
         }
     ]
 }
