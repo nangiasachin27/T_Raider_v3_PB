@@ -2,25 +2,37 @@
 ============================================================
 🎛️ AUTO MODE SELECTION (Profit Chaser)
 ============================================================
-Selected: BALANCED
-Reason: Circuit breaker (BALANCED): DD=7.9% (>=5%). [WR=90% DD=7.9% Sharpe=0.14 ConsecLosses=0]
+Selected: AGGRESSIVE
+Reason: All circuit breakers clear. [WR=90% DD=4.2% Sharpe=0.35 ConsecLosses=1] | Recovery confirmed after 2/2 clean reads.
 ============================================================
 
 
 ──────────────────────────────────────────────────────────────────────
-  T_Raider Profit Chaser  |  2026-12-07 15:58:10
+  T_Raider Profit Chaser  |  2026-12-14 21:24:07
 ──────────────────────────────────────────────────────────────────────
   Target         : 7.0%
-  Urgency        : 1.0x  (effective weak threshold: -4.00%)
-  Days left      : 66
-  Effective mode : BALANCED
+  Urgency        : 1.0x  (effective weak threshold: -3.00%)
+  Days left      : 87
+  Effective mode : AGGRESSIVE
   Dry run        : True
 
-  Fetching prices for 7 holdings…
+  Fetching prices for 5 holdings…
 
-  Portfolio return : 6.39%
+  Portfolio return : nan%
   Target           : 7.0%
-  Gap              : 0.61%
+  Gap              : nan%
 
-  ✅ Gap (0.61%) is less than 40% of target (2.80%) — close enough, no rotation.
+  Checking regime & macro gates…
+
+───────────────────────────────────────────────────────
+🌍 MACRO ENVIRONMENT — India (NSE/BSE)
+───────────────────────────────────────────────────────
+  Volatility (VIX)  : 🟢 14.9  [NORMAL]
+  Institutional Flow: 🟢 ₹+812M  [BULLISH]
+  Overnight (Ref)   : 🟡 -1.15%
+  Calendar          : 🟢 No scheduled risk events today
+───────────────────────────────────────────────────────
+
+
+  ✅ No positions below weak threshold (-3.00%). Nothing to sell.
   💾 quarterly_config.json saved.
