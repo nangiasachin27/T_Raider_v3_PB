@@ -1,13 +1,13 @@
 {
-    "cash": 2773.0686569213867,
+    "cash": 351.2986583709717,
     "holdings": {
         "IDEA.NS": {
-            "qty": 2287,
+            "qty": 2241,
             "entry_price": 11.239999771118164,
             "entry_date": "2026-12-14"
         },
         "UNIONBANK.NS": {
-            "qty": 127,
+            "qty": 126,
             "entry_price": 201.55999755859375,
             "entry_date": "2026-12-14"
         },
@@ -24,7 +24,13 @@
         "HDFCLIFE.NS": {
             "qty": 42,
             "entry_price": 600.7999877929688,
-            "entry_date": "2026-12-14"
+            "entry_date": "2026-12-14",
+            "peak_price": 611.4
+        },
+        "POONAWALLA.NS": {
+            "qty": 6,
+            "entry_price": 526.25,
+            "entry_date": "2026-12-15"
         }
     },
     "history": [
@@ -2565,6 +2571,33 @@
             "price": 600.7999877929688,
             "strategy": "ATR Sized (ATR:15.5) [BALANCED]",
             "total": 25233.6
+        },
+        {
+            "timestamp": "2026-12-15 09:51:29",
+            "ticker": "IDEA.NS",
+            "side": "sell",
+            "qty": 46,
+            "price": 11.550000190734863,
+            "strategy": "ConcentrationTrim (20.4% -> 20%)",
+            "total": 531.3
+        },
+        {
+            "timestamp": "2026-12-15 09:51:29",
+            "ticker": "UNIONBANK.NS",
+            "side": "sell",
+            "qty": 1,
+            "price": 204.42999267578125,
+            "strategy": "ConcentrationTrim (20.1% -> 20%)",
+            "total": 204.43
+        },
+        {
+            "timestamp": "2026-12-15 09:51:37",
+            "ticker": "POONAWALLA.NS",
+            "side": "buy",
+            "qty": 6,
+            "price": 526.25,
+            "strategy": "ATR Sized (ATR:15.4) [AGGRESSIVE]",
+            "total": 3157.5
         }
     ]
 }
