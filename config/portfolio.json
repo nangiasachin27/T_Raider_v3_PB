@@ -1,5 +1,5 @@
 {
-    "cash": 351.2986583709717,
+    "cash": 24.89790153503418,
     "holdings": {
         "IDEA.NS": {
             "qty": 2241,
@@ -16,21 +16,20 @@
             "entry_price": 1854.800048828125,
             "entry_date": "2026-12-14"
         },
-        "ANGELONE.NS": {
-            "qty": 62,
-            "entry_price": 404.95001220703125,
-            "entry_date": "2026-12-14"
-        },
         "HDFCLIFE.NS": {
-            "qty": 42,
+            "qty": 41,
             "entry_price": 600.7999877929688,
-            "entry_date": "2026-12-14",
-            "peak_price": 611.4
+            "entry_date": "2026-12-14"
         },
         "POONAWALLA.NS": {
             "qty": 6,
             "entry_price": 526.25,
             "entry_date": "2026-12-15"
+        },
+        "CANBK.NS": {
+            "qty": 200,
+            "entry_price": 126.33000183105469,
+            "entry_date": "2026-12-16"
         }
     },
     "history": [
@@ -2598,6 +2597,33 @@
             "price": 526.25,
             "strategy": "ATR Sized (ATR:15.4) [AGGRESSIVE]",
             "total": 3157.5
+        },
+        {
+            "timestamp": "2026-12-16 09:51:29",
+            "ticker": "HDFCLIFE.NS",
+            "side": "sell",
+            "qty": 1,
+            "price": 610.7999877929688,
+            "strategy": "ConcentrationTrim (20.2% -> 20%)",
+            "total": 610.8
+        },
+        {
+            "timestamp": "2026-12-16 09:51:42",
+            "ticker": "ANGELONE.NS",
+            "side": "sell",
+            "qty": 62,
+            "price": 392.3999938964844,
+            "strategy": "Signal Exit",
+            "total": 24328.8
+        },
+        {
+            "timestamp": "2026-12-16 09:51:42",
+            "ticker": "CANBK.NS",
+            "side": "buy",
+            "qty": 200,
+            "price": 126.33000183105469,
+            "strategy": "ATR Sized (ATR:3.9) [AGGRESSIVE]",
+            "total": 25266.0
         }
     ]
 }
