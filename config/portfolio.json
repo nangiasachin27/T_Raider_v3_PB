@@ -19,12 +19,14 @@
         "HDFCLIFE.NS": {
             "qty": 41,
             "entry_price": 600.7999877929688,
-            "entry_date": "2026-12-14"
+            "entry_date": "2026-12-14",
+            "peak_price": 603.5
         },
         "POONAWALLA.NS": {
             "qty": 6,
             "entry_price": 526.25,
-            "entry_date": "2026-12-15"
+            "entry_date": "2026-12-15",
+            "peak_price": 535.95
         },
         "CANBK.NS": {
             "qty": 200,
