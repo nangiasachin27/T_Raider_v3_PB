@@ -1,5 +1,5 @@
 {
-    "cash": 24.89790153503418,
+    "cash": 565.8679027557373,
     "holdings": {
         "IDEA.NS": {
             "qty": 2241,
@@ -7,7 +7,7 @@
             "entry_date": "2026-12-14"
         },
         "UNIONBANK.NS": {
-            "qty": 126,
+            "qty": 124,
             "entry_price": 201.55999755859375,
             "entry_date": "2026-12-14"
         },
@@ -26,10 +26,10 @@
             "qty": 6,
             "entry_price": 526.25,
             "entry_date": "2026-12-15",
-            "peak_price": 535.95
+            "peak_price": 542.5
         },
         "CANBK.NS": {
-            "qty": 200,
+            "qty": 199,
             "entry_price": 126.33000183105469,
             "entry_date": "2026-12-16"
         }
@@ -2626,6 +2626,24 @@
             "price": 126.33000183105469,
             "strategy": "ATR Sized (ATR:3.9) [AGGRESSIVE]",
             "total": 25266.0
+        },
+        {
+            "timestamp": "2026-12-18 09:51:30",
+            "ticker": "UNIONBANK.NS",
+            "side": "sell",
+            "qty": 2,
+            "price": 206.05999755859375,
+            "strategy": "ConcentrationTrim (20.2% -> 20%)",
+            "total": 412.12
+        },
+        {
+            "timestamp": "2026-12-18 09:51:30",
+            "ticker": "CANBK.NS",
+            "side": "sell",
+            "qty": 1,
+            "price": 128.85000610351562,
+            "strategy": "ConcentrationTrim (20.1% -> 20%)",
+            "total": 128.85
         }
     ]
 }
