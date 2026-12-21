@@ -3,36 +3,65 @@
 🎛️ AUTO MODE SELECTION (Profit Chaser)
 ============================================================
 Selected: AGGRESSIVE
-Reason: All circuit breakers clear. [WR=90% DD=4.2% Sharpe=0.35 ConsecLosses=1] | Recovery confirmed after 2/2 clean reads.
+Reason: All circuit breakers clear. [WR=90% DD=3.8% Sharpe=0.35 ConsecLosses=0]
 ============================================================
 
 
 ──────────────────────────────────────────────────────────────────────
-  T_Raider Profit Chaser  |  2026-12-14 21:24:07
+  T_Raider Profit Chaser  |  2026-12-21 12:11:19
 ──────────────────────────────────────────────────────────────────────
   Target         : 7.0%
   Urgency        : 1.0x  (effective weak threshold: -3.00%)
-  Days left      : 87
+  Days left      : 80
   Effective mode : AGGRESSIVE
   Dry run        : True
 
-  Fetching prices for 5 holdings…
+  Fetching prices for 6 holdings…
 
-  Portfolio return : nan%
+  Portfolio return : -2.67%
   Target           : 7.0%
-  Gap              : nan%
+  Gap              : 9.67%
 
   Checking regime & macro gates…
 
 ───────────────────────────────────────────────────────
 🌍 MACRO ENVIRONMENT — India (NSE/BSE)
 ───────────────────────────────────────────────────────
-  Volatility (VIX)  : 🟢 14.9  [NORMAL]
-  Institutional Flow: 🟢 ₹+812M  [BULLISH]
-  Overnight (Ref)   : 🟡 -1.15%
+  Volatility (VIX)  : 🟢 13.6  [NORMAL]
+  Institutional Flow: 🔴 ₹-151M  [BEARISH]
+  Overnight (Ref)   : 🟢 +1.46%
   Calendar          : 🟢 No scheduled risk events today
 ───────────────────────────────────────────────────────
 
 
-  ✅ No positions below weak threshold (-3.00%). Nothing to sell.
+  Fetching prices for 2 candidate stocks…
+
+======================================================================
+🎯  T_RAIDER PROFIT CHASER
+======================================================================
+  Mode          : AGGRESSIVE
+  Regime        : Nifty 25563 vs EMA50 24957 -> UPTREND ✅
+  Quarter target: 7.0%  |  Current return : -2.67%
+  Gap to target : 9.67%          |  Days left      : 80
+  Urgency mult  : 1.0x
+  Buys allowed  : YES
+  Run type      : 🔍 DRY RUN — no orders placed
+======================================================================
+
+  📉 SELL (1 position):
+  Ticker          Qty      Price   Return        Value
+  ------------------------------------------------------
+  UNIONBANK.NS    124 ₹  195.11    -3.2% ₹    24,194
+
+  📈 BUY (1 position):
+  Ticker          Qty      Price         Cost   Score
+  ------------------------------------------------------
+  AUBANK.NS         5 ₹  953.90 ₹     4,770  100.0%
+
+  Capital freed : ₹      24,194
+  Capital used  : ₹       4,770
+  Residual cash : ₹      19,424
+======================================================================
   💾 quarterly_config.json saved.
+
+  📁 Chaser log updated -> config/manual_logs/chaser_log.json

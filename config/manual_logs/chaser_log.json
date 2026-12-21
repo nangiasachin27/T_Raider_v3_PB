@@ -25,5 +25,34 @@
       }
     ],
     "buys": []
+  },
+  {
+    "timestamp": "2026-12-21T12:11:20.904444",
+    "mode": "AGGRESSIVE",
+    "dry_run": true,
+    "current_return": -2.675,
+    "target_pct": 7.0,
+    "gap_pct": 9.675,
+    "sells": [
+      {
+        "ticker": "UNIONBANK.NS",
+        "qty": 124,
+        "current_price": 195.11,
+        "return_pct": -3.2,
+        "market_value": 24193.64,
+        "reason": "ProfitChaser:Weak (-3.2%)"
+      }
+    ],
+    "buys": [
+      {
+        "ticker": "AUBANK.NS",
+        "qty": 5,
+        "current_price": 953.9,
+        "estimated_cost": 4769.5,
+        "stability_score": 100.0,
+        "strategy": "MACD",
+        "reason": "ProfitChaser:Strong (score 100.0%)"
+      }
+    ]
   }
 ]
