@@ -1,5 +1,5 @@
 {
-    "cash": 641.6060409545898,
+    "cash": 2558.856101989746,
     "holdings": {
         "UNIONBANK.NS": {
             "qty": 124,
@@ -23,7 +23,7 @@
             "peak_price": 1091.6
         },
         "NYKAA.NS": {
-            "qty": 69,
+            "qty": 64,
             "entry_price": 370.3500061035156,
             "entry_date": "2026-12-29"
         },
@@ -2697,6 +2697,15 @@
             "price": 1089.5,
             "strategy": "ATR Sized (ATR:29.3) [AGGRESSIVE]",
             "total": 21790.0
+        },
+        {
+            "timestamp": "2026-12-30 09:51:40",
+            "ticker": "NYKAA.NS",
+            "side": "sell",
+            "qty": 5,
+            "price": 383.45001220703125,
+            "strategy": "ConcentrationTrim (21.3% -> 20%)",
+            "total": 1917.25
         }
     ]
 }
