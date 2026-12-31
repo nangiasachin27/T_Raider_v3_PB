@@ -25,7 +25,8 @@
         "NYKAA.NS": {
             "qty": 64,
             "entry_price": 370.3500061035156,
-            "entry_date": "2026-12-29"
+            "entry_date": "2026-12-29",
+            "peak_price": 385.35
         },
         "TATACONSUM.NS": {
             "qty": 20,
