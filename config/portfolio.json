@@ -26,12 +26,13 @@
             "qty": 64,
             "entry_price": 370.3500061035156,
             "entry_date": "2026-12-29",
-            "peak_price": 385.35
+            "peak_price": 387.5
         },
         "TATACONSUM.NS": {
             "qty": 20,
             "entry_price": 1089.5,
-            "entry_date": "2026-12-29"
+            "entry_date": "2026-12-29",
+            "peak_price": 1094.1
         }
     },
     "history": [
